@@ -1,7 +1,7 @@
 {
-  "version": "1.1.228",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.228/update_v1.1.228.zip",
-  "sha256": "bc391e227afd4799887ff0de7a57c438da7e4bd70062d53435daaca09e70c7c3",
-  "sig": "x02wiFDAJSd6XqT6TlCydk+VwfU4aooH52pS5ubQ7vFKTVnXYoAA6/jcDikmaMJlnPLfm9iNaUBpAUbUPgd2DA==",
-  "notes": "Login: no repeat login after a wrong password; GPM 'Sign in as' chooser blocked in every frame; GPM ProfileInUse auto-restart; Hotmail recovery mail fallback (Email Recover Old / Mail Info); 2FA Thai + SMS/FIDO confirm; passkey/2FA fixes; script-done summary per task."
+  "version": "1.1.229",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.229/update_v1.1.229.zip",
+  "sha256": "d999b6b50490a23d38dac8de8cd40431c44d74c63e22280becc38dc7c2ad15c0",
+  "sig": "0c550SrPw3KwX4Pn1MNKSJWze1Efm77BpnLLPZeL/2HwQgHyhcAQQqb4z2WHPMBKWkb+2/BCs7CNnTIKHOyKAQ==",
+  "notes": "1.1.229: no repeat logins after 2 failed tries (Reel/Passkey/2FA too); Hotmail tool start shown in Status + fails fast with the reason; Primary Location country code for more places; profile name read in Italian/any language"
 }
