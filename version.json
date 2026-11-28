@@ -1,7 +1,7 @@
 {
   "version": "1.1.229",
   "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.229/update_v1.1.229.zip",
-  "sha256": "d999b6b50490a23d38dac8de8cd40431c44d74c63e22280becc38dc7c2ad15c0",
-  "sig": "0c550SrPw3KwX4Pn1MNKSJWze1Efm77BpnLLPZeL/2HwQgHyhcAQQqb4z2WHPMBKWkb+2/BCs7CNnTIKHOyKAQ==",
-  "notes": "1.1.229: no repeat logins after 2 failed tries (Reel/Passkey/2FA too); Hotmail tool start shown in Status + fails fast with the reason; Primary Location country code for more places; profile name read in Italian/any language"
+  "sha256": "9f3a848c98b87b861a6f3474f4d4bb138c8f67d6f294e9661958e9ad2a7634e9",
+  "sig": "0Zdo7hVbjQ/7SlKg4YlWn1Ht6cGWlIiGvDVwB0Zq4LgQoz3MlUSp6+3py0pYIoLrcbCmbecQGU5U43TKKi4ZCA==",
+  "notes": "1.1.229: no repeat logins after 2 failed tries (Reel/Passkey/2FA too); Hotmail tool start shown in Status + fails fast with the reason; Primary Location country code for more places; profile name read in Italian/any language; cumulative since 1.1.215 (email tool files included)"
 }
