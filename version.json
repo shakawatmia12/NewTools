@@ -1,7 +1,7 @@
 {
-  "version": "1.1.229",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.229/update_v1.1.229.zip",
-  "sha256": "9f3a848c98b87b861a6f3474f4d4bb138c8f67d6f294e9661958e9ad2a7634e9",
-  "sig": "0Zdo7hVbjQ/7SlKg4YlWn1Ht6cGWlIiGvDVwB0Zq4LgQoz3MlUSp6+3py0pYIoLrcbCmbecQGU5U43TKKi4ZCA==",
-  "notes": "1.1.229: no repeat logins after 2 failed tries (Reel/Passkey/2FA too); Hotmail tool start shown in Status + fails fast with the reason; Primary Location country code for more places; profile name read in Italian/any language; cumulative since 1.1.215 (email tool files included)"
+  "version": "1.1.230",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.230/update_v1.1.230.zip",
+  "sha256": "7b399f1bf0c90f4cfb8084d607ae83ee59b9bc591c361441817bc1a52df7be79",
+  "sig": "2b06WEUY5n7ZhnYxUSUiA/Z/pGvFcS+zhuAi8/6IL0XB5KSz4qZfr9b/AcXAB2yhI4aVvgBeGxqlMuj72KjDDw==",
+  "notes": "1.1.230: Warm Up friend growth - friend requests are confirmed again (Facebook renamed the button), 40-60 a session; friend hub (accounts send requests to people who sent requests in the last 24 h); big local groups + their members; 100-friend goal pacing; request block waits Facebook's stated time; 282/956 pages switched to English in any language; cumulative since 1.1.215"
 }
