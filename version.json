@@ -1,7 +1,7 @@
 {
-  "version": "1.1.232",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.232/update_v1.1.232.zip",
-  "sha256": "9dbc1151f52f6f570d54701caebd5b28c73c60e5ee9d2242bf2169a967a701b9",
-  "sig": "EtYeomVvnBcKgCrcu87maYBn9R244jkMBdBezClt/mu20B/RoPoBJivedhU3jXe9YyRACxFzteEkW5c662bpAg==",
-  "notes": "2FA passkey re-confirm fix: right saved key on the tab, sign is checked, Try another way, clear message when Facebook offers no Authentication app"
+  "version": "1.1.233",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.233/update_v1.1.233.zip",
+  "sha256": "2f4fffd1109b7b9d0cfaeda7943b5141621a631d2e156ba0f68948ff05f8eb6f",
+  "sig": "mkSs8RJHT1qcSmw4ExZLJbzbADiC64CyHQLjPf3SQnubZxFM5phUeELPjIH5o1dT6gX6wuRUR97yOrUC3agBBA==",
+  "notes": "Device Info column: copy an account with its whole device (Web + M + GPM) to another PC, import = same device, logged in; 2FA passkey fixes"
 }
