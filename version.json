@@ -1,7 +1,7 @@
 {
-  "version": "1.1.230",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.230/update_v1.1.230.zip",
-  "sha256": "7b399f1bf0c90f4cfb8084d607ae83ee59b9bc591c361441817bc1a52df7be79",
-  "sig": "2b06WEUY5n7ZhnYxUSUiA/Z/pGvFcS+zhuAi8/6IL0XB5KSz4qZfr9b/AcXAB2yhI4aVvgBeGxqlMuj72KjDDw==",
-  "notes": "1.1.230: Warm Up friend growth - friend requests are confirmed again (Facebook renamed the button), 40-60 a session; friend hub (accounts send requests to people who sent requests in the last 24 h); big local groups + their members; 100-friend goal pacing; request block waits Facebook's stated time; 282/956 pages switched to English in any language; cumulative since 1.1.215"
+  "version": "1.1.231",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.231/update_v1.1.231.zip",
+  "sha256": "4c71fc4f1ba0d4d983ed1da80500d1420ac29331c64eac0d4beec00ecddf0867",
+  "sig": "r/aWB14x45U2GdKYKU1X2eHtKRyQq81pKoJMNW4mV0jLAb9O/pJnPjDQQGvoyHKo5PaA9SDGbOIdEACB1NRzDw==",
+  "notes": "1.1.231: Account Info folders listed in the order you made them (new folder at the bottom); fixes from GitHub bugs - After Check no longer fails 4x on an account waiting for a re-check, 2FA approval screen at login, GPM dead proxy not retried every 3 min, slow PCs get more time to open Chrome, passkey sign-in during Passkey Create, name/gender read waits past the cookie page, profile menu left open over the feed is closed"
 }
