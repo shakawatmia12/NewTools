@@ -1,7 +1,7 @@
 {
-  "version": "1.1.231",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.231/update_v1.1.231.zip",
-  "sha256": "4c71fc4f1ba0d4d983ed1da80500d1420ac29331c64eac0d4beec00ecddf0867",
-  "sig": "r/aWB14x45U2GdKYKU1X2eHtKRyQq81pKoJMNW4mV0jLAb9O/pJnPjDQQGvoyHKo5PaA9SDGbOIdEACB1NRzDw==",
-  "notes": "1.1.231: Account Info folders listed in the order you made them (new folder at the bottom); fixes from GitHub bugs - After Check no longer fails 4x on an account waiting for a re-check, 2FA approval screen at login, GPM dead proxy not retried every 3 min, slow PCs get more time to open Chrome, passkey sign-in during Passkey Create, name/gender read waits past the cookie page, profile menu left open over the feed is closed"
+  "version": "1.1.232",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.232/update_v1.1.232.zip",
+  "sha256": "9dbc1151f52f6f570d54701caebd5b28c73c60e5ee9d2242bf2169a967a701b9",
+  "sig": "EtYeomVvnBcKgCrcu87maYBn9R244jkMBdBezClt/mu20B/RoPoBJivedhU3jXe9YyRACxFzteEkW5c662bpAg==",
+  "notes": "2FA passkey re-confirm fix: right saved key on the tab, sign is checked, Try another way, clear message when Facebook offers no Authentication app"
 }
