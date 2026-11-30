@@ -1,7 +1,7 @@
 {
-  "version": "1.1.233",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.233/update_v1.1.233.zip",
-  "sha256": "2f4fffd1109b7b9d0cfaeda7943b5141621a631d2e156ba0f68948ff05f8eb6f",
-  "sig": "mkSs8RJHT1qcSmw4ExZLJbzbADiC64CyHQLjPf3SQnubZxFM5phUeELPjIH5o1dT6gX6wuRUR97yOrUC3agBBA==",
-  "notes": "Device Info column: copy an account with its whole device (Web + M + GPM) to another PC, import = same device, logged in; 2FA passkey fixes"
+  "version": "1.1.234",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.234/update_v1.1.234.zip",
+  "sha256": "23d9fa03a77863ddbd14ea36683b39b4785682385dabfe26dd572c028376a1c6",
+  "sig": "M9emMC9vHpGTG5gN66k1u/5b9XNEF/vxGwQkG63L8b0zBETPxPOhRud4k8PSb08yoVnh69xgqsH58R1r/73wCg==",
+  "notes": "Primary Method real result (browser click + cookie no browser), any-language English switch for every account, passkey/2FA/login/like fixes, Device Info backfill, 150+ GitHub bug fixes"
 }
