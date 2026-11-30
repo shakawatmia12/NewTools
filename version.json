@@ -1,7 +1,7 @@
 {
-  "version": "1.1.235",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.235/update_v1.1.235.zip",
-  "sha256": "98f5d795538fcd943ca2d93bb1721127ba45d4037a58d61b77dc7c081ba61bd3",
-  "sig": "YRxX56eumJBKxiwvJpNUCP4psssvSgzsDJ96bFJZTYa1XDCsmVf148b3ybcNccza+jJHgYuRYAmt+btc46aoBA==",
-  "notes": "Exact creation date: Facebook's own Joined Facebook date for every account (web, m, cookie, Collect Info), any language"
+  "version": "1.1.236",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.236/update_v1.1.236.zip",
+  "sha256": "dfb9c8f07d7b6139b412c6441500362f7c389ed0c4993dc0a84f2f106f6f598a",
+  "sig": "GAX1ncHqMexi4gLLR8cUC/CQ0kUbYO1O0DbditVIMQfe+wle1x33eHqPXNATJiDWOSODp4FH4IiPYuI4RJjmDw==",
+  "notes": "Logout Cookie works on every useragent (checked on Facebook's side), Warm Up feed frees RAM, exact Collect Info (no guesses)"
 }
