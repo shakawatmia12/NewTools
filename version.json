@@ -1,7 +1,7 @@
 {
-  "version": "1.1.234",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.234/update_v1.1.234.zip",
-  "sha256": "23d9fa03a77863ddbd14ea36683b39b4785682385dabfe26dd572c028376a1c6",
-  "sig": "M9emMC9vHpGTG5gN66k1u/5b9XNEF/vxGwQkG63L8b0zBETPxPOhRud4k8PSb08yoVnh69xgqsH58R1r/73wCg==",
-  "notes": "Primary Method real result (browser click + cookie no browser), any-language English switch for every account, passkey/2FA/login/like fixes, Device Info backfill, 150+ GitHub bug fixes"
+  "version": "1.1.235",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.235/update_v1.1.235.zip",
+  "sha256": "98f5d795538fcd943ca2d93bb1721127ba45d4037a58d61b77dc7c081ba61bd3",
+  "sig": "YRxX56eumJBKxiwvJpNUCP4psssvSgzsDJ96bFJZTYa1XDCsmVf148b3ybcNccza+jJHgYuRYAmt+btc46aoBA==",
+  "notes": "Exact creation date: Facebook's own Joined Facebook date for every account (web, m, cookie, Collect Info), any language"
 }
