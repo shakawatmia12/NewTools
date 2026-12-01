@@ -1,7 +1,7 @@
 {
-  "version": "1.1.237",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.237/update_v1.1.237.zip",
-  "sha256": "2801f8a4c300aa14ea0950fdd656cb8ceadb9448a08f4b75b95aa67033f76929",
-  "sig": "Df5jW9gwJY7BzV8WmQNQloY4yOOo2IOuRknQ6LKgUgVn9d5GBzv2wEa139jG8wE9QV8MneSNFi+woCaX8C4fBA==",
-  "notes": "GitHub bug sweep: 2FA in any language, passkey per-account fix, birthday any language, mail site TLS fallback, created date, Warm Up fixes"
+  "version": "1.1.238",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.238/update_v1.1.238.zip",
+  "sha256": "c04b3a259abd342771c10e8117a77faa64179162f84bc1acffdb08e0e3c2eac5",
+  "sig": "VcI4VhaOjJ//Di8BpGPEUpF5P8Up1el1PPdtxKrsRST/+ZAfTv8WfWRhtG8oDRdxyJ+cfce0L9LIFOsOg1yiDA==",
+  "notes": "Captcha: no guessed answers on 282/956 (two reads must agree, real-size picture, fresh picture instead of a guess); French/Bengali 2FA method + authenticator screens; language-free Add Friends suggestions; Open Browser no longer closes your dialogs; Visit Profiles real friends only; missing sqlite3.dll fixed; many GitHub fixes."
 }
