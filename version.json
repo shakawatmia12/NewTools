@@ -1,7 +1,7 @@
 {
-  "version": "1.1.238",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.238/update_v1.1.238.zip",
-  "sha256": "c04b3a259abd342771c10e8117a77faa64179162f84bc1acffdb08e0e3c2eac5",
-  "sig": "VcI4VhaOjJ//Di8BpGPEUpF5P8Up1el1PPdtxKrsRST/+ZAfTv8WfWRhtG8oDRdxyJ+cfce0L9LIFOsOg1yiDA==",
-  "notes": "Captcha: no guessed answers on 282/956 (two reads must agree, real-size picture, fresh picture instead of a guess); French/Bengali 2FA method + authenticator screens; language-free Add Friends suggestions; Open Browser no longer closes your dialogs; Visit Profiles real friends only; missing sqlite3.dll fixed; many GitHub fixes."
+  "version": "1.1.239",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.239/update_v1.1.239.zip",
+  "sha256": "3a3f20adda4d8c1c5c56039295e2066cd067f035ccd0328279f4687e2e10657d",
+  "sig": "dxpUCX4WOVzjNB235rejTD0ts/GOzF3+E+Fh6i5ZbOeH66uwj+LsfPUgnJhca4F+E+RlKdNchBlU4VxTo/tCAw==",
+  "notes": "956 unlock now solves Facebook's picture captcha (Complete a verification challenge) with the no-guess solver; non-English friend-request privacy skipped safely; login reset not a broken link."
 }
