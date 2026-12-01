@@ -1,7 +1,7 @@
 {
-  "version": "1.1.239",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.239/update_v1.1.239.zip",
-  "sha256": "3a3f20adda4d8c1c5c56039295e2066cd067f035ccd0328279f4687e2e10657d",
-  "sig": "dxpUCX4WOVzjNB235rejTD0ts/GOzF3+E+Fh6i5ZbOeH66uwj+LsfPUgnJhca4F+E+RlKdNchBlU4VxTo/tCAw==",
-  "notes": "956 unlock now solves Facebook's picture captcha (Complete a verification challenge) with the no-guess solver; non-English friend-request privacy skipped safely; login reset not a broken link."
+  "version": "1.1.240",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.240/update_v1.1.240.zip",
+  "sha256": "5302e35d802625ad27cfdb0f969d8f540057e8ebd575609ac6cf527e2c5e8ee6",
+  "sig": "xQFJZzRwNJEqRO0TCmQqM4XxEVKnSLyrZ0tALfEmppMlH2xLO1RUHvXqBWcOxpVIdndPKp4w6ZptE9dmAPoXBQ==",
+  "notes": "282/956/login reCAPTCHA: captcha API token asked at once with the picture solve; a box Google won't tick stops at once; late box solved fast. Add friends by UID no longer counts a tap that opened the profile. 2FA key wrong closes the window."
 }
