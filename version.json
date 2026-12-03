@@ -1,7 +1,7 @@
 {
-  "version": "1.1.243",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.243.zip",
-  "sha256": "3bc7e039037206f6802a5c659545ac382ddd20bb5df26b371bc81c6cf4f0cff2",
-  "sig": "CfKYgY8WMg8a7ROVsgUc9lfhpiJOP2uLg+zxitN1skk8923H7DXFcqaTL5CYMVNusyoIS6zNedDKXFZsnlEBBA==",
-  "notes": "Page admin transfer / remove admin / remove yourself: password also read from Account Info, every account of a script runs (all browsers open together). Update download resumes when the line breaks. Everything the app makes (temp, Clearcote engine, backups) stays inside the app folder. Page invite Accept fixed, UK ads-consent page passed."
+  "version": "1.1.244",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.244.zip",
+  "sha256": "d8c860bfed4690c59dedf15906f591a1c1e98ff39d8c7d2b68bd9de55d0c99ac",
+  "sig": "0NY93q+1OIFZWiOQLHGjBUA/Hhw7ABrJhxnADPOz39br9C/+4GU/9qj3T5aRaBENUwwxSOaCn14ShO9HsKSvAQ==",
+  "notes": "Page tasks in a script: each account opens its browser ONCE, reads its Pages right there (nothing saved) and gives/removes admin on each - 'already' when it is already done. Stop also stops Page tasks. Remove yourself drops the Page from that account's column. A profile held by an old Chrome is closed and opened again."
 }
