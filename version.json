@@ -1,7 +1,7 @@
 {
-  "version": "1.1.241",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.241/update_v1.1.241.zip",
-  "sha256": "b7cdec9c27c061d86c1b63a7c547ec35d8862830c3a9c8399e6a98b2464adba3",
-  "sig": "1+rYabywetsW+M49ljWzDFO5AiEADKzG+0Z3O9LC4f1SK1islLTa7JU0d5IiT3troa4DY9Yh2C3WFGG02lB7AA==",
-  "notes": "956 unlock asks a real new code and says the true reason; Move Page Admin takes only a fresh code and waits for a late one, and clears the moved Page from the old account's Page Pro; passkey JSON can't become a UID; After Check seen file can't shrink; selfie clip waits on a busy PC; false 'stuck' reports gone; change-password notice closed; Like off-screen brought back."
+  "version": "1.1.242",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.242/update_v1.1.242.zip",
+  "sha256": "44e1a4ef7b581461ffbfd3ee547d30ed7ecbb0c9235afc246cd322c07adc2377",
+  "sig": "/awsd3bH2uXJSTFNBhmtW8fKmrxKXVx/VifmqudNRvP5qshDR2Hl1uE2On0AX6cGDPNQU6jgUm9wojB9LUz6DA==",
+  "notes": "No code spam: one code ledger per account for every task (90 s gap, max 3 per 15 min, Facebook's wait respected), only the newest code is typed - never an old one. Page tasks (admin transfer / remove admin / remove yourself) work for Browser accounts and load the page list by themselves; a logged-out screen is never read as a Page."
 }
