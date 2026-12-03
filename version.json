@@ -1,7 +1,7 @@
 {
   "version": "1.1.242",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.242/update_v1.1.242.zip",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.242.zip",
   "sha256": "44e1a4ef7b581461ffbfd3ee547d30ed7ecbb0c9235afc246cd322c07adc2377",
-  "sig": "/awsd3bH2uXJSTFNBhmtW8fKmrxKXVx/VifmqudNRvP5qshDR2Hl1uE2On0AX6cGDPNQU6jgUm9wojB9LUz6DA==",
+  "sig": "OR8XLVFetRz2iWyzWRYNOpqU8b2MJoWA01Blqo29AdmOhfGxqMHrWW7Ip+uc46le6t/CbddAbrNpaJB0mmWIBQ==",
   "notes": "No code spam: one code ledger per account for every task (90 s gap, max 3 per 15 min, Facebook's wait respected), only the newest code is typed - never an old one. Page tasks (admin transfer / remove admin / remove yourself) work for Browser accounts and load the page list by themselves; a logged-out screen is never read as a Page."
 }
