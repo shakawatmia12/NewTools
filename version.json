@@ -1,7 +1,7 @@
 {
-  "version": "1.1.242",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.242.zip",
-  "sha256": "44e1a4ef7b581461ffbfd3ee547d30ed7ecbb0c9235afc246cd322c07adc2377",
-  "sig": "OR8XLVFetRz2iWyzWRYNOpqU8b2MJoWA01Blqo29AdmOhfGxqMHrWW7Ip+uc46le6t/CbddAbrNpaJB0mmWIBQ==",
-  "notes": "No code spam: one code ledger per account for every task (90 s gap, max 3 per 15 min, Facebook's wait respected), only the newest code is typed - never an old one. Page tasks (admin transfer / remove admin / remove yourself) work for Browser accounts and load the page list by themselves; a logged-out screen is never read as a Page."
+  "version": "1.1.243",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.243.zip",
+  "sha256": "3bc7e039037206f6802a5c659545ac382ddd20bb5df26b371bc81c6cf4f0cff2",
+  "sig": "CfKYgY8WMg8a7ROVsgUc9lfhpiJOP2uLg+zxitN1skk8923H7DXFcqaTL5CYMVNusyoIS6zNedDKXFZsnlEBBA==",
+  "notes": "Page admin transfer / remove admin / remove yourself: password also read from Account Info, every account of a script runs (all browsers open together). Update download resumes when the line breaks. Everything the app makes (temp, Clearcote engine, backups) stays inside the app folder. Page invite Accept fixed, UK ads-consent page passed."
 }
