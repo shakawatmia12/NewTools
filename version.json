@@ -1,7 +1,7 @@
 {
-  "version": "1.1.247",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.247.zip",
-  "sha256": "d33cbf9d12fed423bfa1e33c0b5586849ec3d306e1ba6bd5e97ec6d811ef8108",
-  "sig": "fch5e2zwcMj+2n46tJw2Ucsyrdj7CXIC59FS5SS6X6hhPfglLs8N1edGrFntts6YVyyR18zLZb5MN+Si8GmfAA==",
-  "notes": "Login 'Confirm you are human' captcha solved in every task (wrapped heading was read as a plain 282 and skipped; same fix for disabled/suspended/locked screens); Page Create After 7days: Settings (admin UIDs + Page Move System), screen-first category pick with Facebook-listed fallbacks, checkpoint after Create reported"
+  "version": "1.1.248",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.248.zip",
+  "sha256": "820bf95b628da5acd6748b7700481f6c5f8a669c2470cd65bd7033dd0e3cd799",
+  "sig": "onfMSMD9bpNqvpdAtCL9uP8/GQm3UfInVHcohEQLBeYT5cZ0Lu3j+9jaugeHqDUGmpfIGzwoZqlZwG5ihIN9Cg==",
+  "notes": "Browser Run Script 'Create page' step: International (automatic like Warm Up) or Manual name/category, bio, pages per account, admin UIDs + Page Move System; Page Create reports Facebook's checkpoint after Create instead of 'no Page made'"
 }
