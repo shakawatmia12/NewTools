@@ -1,7 +1,7 @@
 {
-  "version": "1.1.251",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.251.zip",
-  "sha256": "20e73832f9a0d4e2c1f9a2b364fa9b9088a6c7590a5485adabc47071c71d6bda",
-  "sig": "434uEmetyx6BUtyJrSb9XJW9h8Grp7gW2KciXxtWQohC6SF/bvcEjXpkmSFk+FKS0W/4UFlkUxrQ8icQAB2WCA==",
-  "notes": "Web feed scroll no longer jumps 4x (human scroll, reactions land: new Facebook Like labels); comments never repeat on the same post; 282 reCAPTCHA tries the audio first (ticks in ~20 s) and reads the picture grid without half-faded tiles; new 'Your account is suspended' screen recognized; Page create picks 'Choose Page type'; Check Cookie is request-based (no browser, 10 at a time); m photo viewer closed with its X; Mouse Access pauses while your hand is on the mouse; locked profiles skipped"
+  "version": "1.1.252",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.252.zip",
+  "sha256": "e5820dc87ea32d2029949f9fe105c088dd4f3b0aed304eacced1e6ddd00b3e15",
+  "sig": "TBo622WFefheHtsk4tIkvLisMtapOfROkBsovZwcN06muKQXWTNGOdaC0NZdQ5X7VoPshy9r+e0cSZ4DsOJmDQ==",
+  "notes": "Warm Up runs 24/7 - no sleep hours: a free window starts the next account at any time; no account gets a 2nd session until every account had 1 (a failed session doesn't count as had and goes first; an account failing 3x a day no longer holds the others); missed sessions made up any time; every Warm Up session/step failure goes to GitHub with its reason; bug report daily caps raised; Warm Up media and the emu2 engine now live inside the app folder (C:\\emu2 stays as a pointer)"
 }
