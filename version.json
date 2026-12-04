@@ -1,7 +1,7 @@
 {
-  "version": "1.1.248",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.248.zip",
-  "sha256": "820bf95b628da5acd6748b7700481f6c5f8a669c2470cd65bd7033dd0e3cd799",
-  "sig": "onfMSMD9bpNqvpdAtCL9uP8/GQm3UfInVHcohEQLBeYT5cZ0Lu3j+9jaugeHqDUGmpfIGzwoZqlZwG5ihIN9Cg==",
-  "notes": "Browser Run Script 'Create page' step: International (automatic like Warm Up) or Manual name/category, bio, pages per account, admin UIDs + Page Move System; Page Create reports Facebook's checkpoint after Create instead of 'no Page made'"
+  "version": "1.1.249",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.249.zip",
+  "sha256": "114325da58b156381c4eee31ef72cebff3cd9ff38cbcf048b94f7f295aace47a",
+  "sig": "Akm1Btwpz0/7pgOi5qwjWH67TrC21uO6spLgT4yBjw5bviH0O+koeu2pR9ncgH9j1MYdZpUqYXylsMgsiaSCCA==",
+  "notes": "Create page: Create pressed only by hand (real mouse when Mouse access is on) - no scripted Enter/DOM click (those drew Facebook's 282); Run Script Create page looks at the newsfeed / videos first and between Pages"
 }
