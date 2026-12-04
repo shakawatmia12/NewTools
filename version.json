@@ -1,7 +1,7 @@
 {
-  "version": "1.1.250",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.250.zip",
-  "sha256": "67d94ad74b09b839b44f03a3f7b6c9ed1774991d21dd2540ac8ba588f958442d",
-  "sig": "jIqudmfAIjoXMYyiVHWHMWia1tGiCYCVQonT5yHk7RyILjQKWrOJYcq26QC02p25xLK6RuRm0kN5U2RgtxNcBA==",
-  "notes": "Browser Mode switch no longer locks accounts: web (PC) and m (phone) are now two separate devices - each keeps its own cookies + site data, and a device's first login is its own (saved passkey first, then password/2FA), never the other device's cookie; login passkey prompt uses the saved passkey before 'Use password'"
+  "version": "1.1.251",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.251.zip",
+  "sha256": "20e73832f9a0d4e2c1f9a2b364fa9b9088a6c7590a5485adabc47071c71d6bda",
+  "sig": "434uEmetyx6BUtyJrSb9XJW9h8Grp7gW2KciXxtWQohC6SF/bvcEjXpkmSFk+FKS0W/4UFlkUxrQ8icQAB2WCA==",
+  "notes": "Web feed scroll no longer jumps 4x (human scroll, reactions land: new Facebook Like labels); comments never repeat on the same post; 282 reCAPTCHA tries the audio first (ticks in ~20 s) and reads the picture grid without half-faded tiles; new 'Your account is suspended' screen recognized; Page create picks 'Choose Page type'; Check Cookie is request-based (no browser, 10 at a time); m photo viewer closed with its X; Mouse Access pauses while your hand is on the mouse; locked profiles skipped"
 }
