@@ -1,7 +1,7 @@
 {
-  "version": "1.1.244",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.244.zip",
-  "sha256": "d8c860bfed4690c59dedf15906f591a1c1e98ff39d8c7d2b68bd9de55d0c99ac",
-  "sig": "0NY93q+1OIFZWiOQLHGjBUA/Hhw7ABrJhxnADPOz39br9C/+4GU/9qj3T5aRaBENUwwxSOaCn14ShO9HsKSvAQ==",
-  "notes": "Page tasks in a script: each account opens its browser ONCE, reads its Pages right there (nothing saved) and gives/removes admin on each - 'already' when it is already done. Stop also stops Page tasks. Remove yourself drops the Page from that account's column. A profile held by an old Chrome is closed and opened again."
+  "version": "1.1.245",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.245.zip",
+  "sha256": "d2f18f7f5e3932743596428d5becf40d91159c220c5ab253be58e4252bea4061",
+  "sig": "Z5iSCJUOmueQ99vukmMrHepRtU+DYo3AUW70vNcb5xADm3Z4m3G8rck+XbuWHcUMl2aPmFjOhHhxA4+fxMGsBA==",
+  "notes": "Page invite: a code asked before Accept is answered first; Facebook 'can't send a code' -> the newest code already in the mail is used, no new code asked; no 3x reopen. Accept is checked on the Page afterwards. Page counts past 50 (all list pages read). Empty page list in ~7 s. Several targets = one check per Page. Logged out mid-task -> relogin + 30-60 s feed. A login Facebook refuses is not pressed again. Saved device never changes."
 }
