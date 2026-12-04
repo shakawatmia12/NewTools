@@ -1,7 +1,7 @@
 {
-  "version": "1.1.249",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.249.zip",
-  "sha256": "114325da58b156381c4eee31ef72cebff3cd9ff38cbcf048b94f7f295aace47a",
-  "sig": "Akm1Btwpz0/7pgOi5qwjWH67TrC21uO6spLgT4yBjw5bviH0O+koeu2pR9ncgH9j1MYdZpUqYXylsMgsiaSCCA==",
-  "notes": "Create page: Create pressed only by hand (real mouse when Mouse access is on) - no scripted Enter/DOM click (those drew Facebook's 282); Run Script Create page looks at the newsfeed / videos first and between Pages"
+  "version": "1.1.250",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.250.zip",
+  "sha256": "67d94ad74b09b839b44f03a3f7b6c9ed1774991d21dd2540ac8ba588f958442d",
+  "sig": "jIqudmfAIjoXMYyiVHWHMWia1tGiCYCVQonT5yHk7RyILjQKWrOJYcq26QC02p25xLK6RuRm0kN5U2RgtxNcBA==",
+  "notes": "Browser Mode switch no longer locks accounts: web (PC) and m (phone) are now two separate devices - each keeps its own cookies + site data, and a device's first login is its own (saved passkey first, then password/2FA), never the other device's cookie; login passkey prompt uses the saved passkey before 'Use password'"
 }
