@@ -1,7 +1,7 @@
 {
-  "version": "1.1.246",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.246.zip",
-  "sha256": "8a7d38fc0e8e34b262254f01a899976d267f5e6d1f9c56a9d9b88d9ed3d40ca5",
-  "sig": "WcLyKDDW4TCG8asCYd7tD5lgLdUHLuLLdTZfZuBVgtl6hWgvw6TqrWB6BKLyi1R/bUFfYkJSPX4diaDcZUmRBQ==",
-  "notes": "Page share: waits for Facebook's loading dialog (no false 'Confirm stayed grey'); access list reads rows behind 'See N More' (no false 'not confirmed', no double invite); other-admins re-check; Facebook 'page isn't available' screen reloaded on invite accept; Page tasks + Move Page Admin never walk a 956 unlock (relogin + feed still); Page result written on the account row instead of 'no result'; settings file read retry"
+  "version": "1.1.247",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.247.zip",
+  "sha256": "d33cbf9d12fed423bfa1e33c0b5586849ec3d306e1ba6bd5e97ec6d811ef8108",
+  "sig": "fch5e2zwcMj+2n46tJw2Ucsyrdj7CXIC59FS5SS6X6hhPfglLs8N1edGrFntts6YVyyR18zLZb5MN+Si8GmfAA==",
+  "notes": "Login 'Confirm you are human' captcha solved in every task (wrapped heading was read as a plain 282 and skipped; same fix for disabled/suspended/locked screens); Page Create After 7days: Settings (admin UIDs + Page Move System), screen-first category pick with Facebook-listed fallbacks, checkpoint after Create reported"
 }
