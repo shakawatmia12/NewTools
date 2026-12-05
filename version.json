@@ -1,7 +1,7 @@
 {
-  "version": "1.1.255",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.255.zip",
-  "sha256": "08dea38b4a4e10eb436c0183adda7890ef71eeb980c7fb382f13aa40d6e533b1",
-  "sig": "RhivGi34WpNa3HW8WONvUrOGsN7UaXQaeWUiLrQsyZmNPYUhiAvM0V1q4CMzDe+BXJWTm/x+PmbmnjjOjRE4CQ==",
-  "notes": "No 99 limit on number boxes; Add Friend by UID works in any Facebook language; stray empty tab in front of the task tab is closed and the task tab comes forward (reported to GitHub); real mouse re-checks its window before pressing; sweep-closed GitHub bugs reopen when they happen again; passkey copy carries Device Info inside"
+  "version": "1.1.256",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.256.zip",
+  "sha256": "229fce5910e012f406fa39399a2fb2943ec0074a9ee315de3110b4fd3cd35976",
+  "sig": "j8KEL3+kVENIfe3npswPO7ltPSmBX6tTMKpRrTTJVtW/eDbwKv6xcw8myS4hnnqKrfBzcZ3iYMnpzFgjvZ8GDg==",
+  "notes": "1.1.256: GitHub bug sweep - Add Friends chat popup, friend count from profile, passkey reconfirm + loading wait, Like under Reactions dialog, CPU-full window gate, learned Warm Up step time, trust-device under Remember Password, no-DNS face stop, memory census"
 }
