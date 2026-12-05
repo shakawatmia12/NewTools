@@ -1,7 +1,7 @@
 {
-  "version": "1.1.252",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.252.zip",
-  "sha256": "e5820dc87ea32d2029949f9fe105c088dd4f3b0aed304eacced1e6ddd00b3e15",
-  "sig": "TBo622WFefheHtsk4tIkvLisMtapOfROkBsovZwcN06muKQXWTNGOdaC0NZdQ5X7VoPshy9r+e0cSZ4DsOJmDQ==",
-  "notes": "Warm Up runs 24/7 - no sleep hours: a free window starts the next account at any time; no account gets a 2nd session until every account had 1 (a failed session doesn't count as had and goes first; an account failing 3x a day no longer holds the others); missed sessions made up any time; every Warm Up session/step failure goes to GitHub with its reason; bug report daily caps raised; Warm Up media and the emu2 engine now live inside the app folder (C:\\emu2 stays as a pointer)"
+  "version": "1.1.253",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.253.zip",
+  "sha256": "d87cebeac30011767bc691ee12bac86ec93863b8ba21d266e36035bf511b514b",
+  "sig": "B/pmBe7bYgb1ufNahIqvsEBggDiALR+it2ec3OCIBuHhrF12v50vG6aHK8h4tQrTwQq5Dm2Di+R9PWEGSdDMDg==",
+  "notes": "Import: the picked folder is kept, folder order fixed, no UI freeze, the same device/UA/GPM is restored from Device Info, no double folders"
 }
