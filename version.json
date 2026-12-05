@@ -1,7 +1,7 @@
 {
-  "version": "1.1.254",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.254.zip",
-  "sha256": "748b28aaa1b5f302cf5dc828d8ec688012d263e2244108b4ffa2b6b2e4e92ca7",
-  "sig": "d4WHRn6sDsEPe/a3Tvxs2LNJtTPKxFJXGGalpwBvmqKNuI18757SWUf4L11GPKxnO6xaJVjQAbKELopwJQp5Dw==",
-  "notes": "Names: no more '(20+) Facebook' (bad names cleared), Check Info: browser closes at the end, Digital creator friends count, new birthday page, windows open on home (no Not Found page), Passkey copy carries its Device Info inside (one Passkey column), mouse pause 12 s, GPM + passkey fixes"
+  "version": "1.1.255",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.255.zip",
+  "sha256": "08dea38b4a4e10eb436c0183adda7890ef71eeb980c7fb382f13aa40d6e533b1",
+  "sig": "RhivGi34WpNa3HW8WONvUrOGsN7UaXQaeWUiLrQsyZmNPYUhiAvM0V1q4CMzDe+BXJWTm/x+PmbmnjjOjRE4CQ==",
+  "notes": "No 99 limit on number boxes; Add Friend by UID works in any Facebook language; stray empty tab in front of the task tab is closed and the task tab comes forward (reported to GitHub); real mouse re-checks its window before pressing; sweep-closed GitHub bugs reopen when they happen again; passkey copy carries Device Info inside"
 }
