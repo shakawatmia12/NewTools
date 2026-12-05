@@ -1,7 +1,7 @@
 {
-  "version": "1.1.257",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.257.zip",
-  "sha256": "09b829d610c96b6bb5b6a756296f31612ba558a5058a9e1e11ab5e329965332f",
-  "sig": "Hhenknnnbs5c/WgKWiv6XzW1N+l2K5uatc+JrePLpzSGfglxIRBy0rX+jKtJGcVm7PLOvk4kRYaQB/34dLMbBw==",
-  "notes": "1.1.257: logged-in feed no longer called '2FA still showing', passkey ready sheet after 3 presses = Facebook side, restriction notice presses only a visible Close"
+  "version": "1.1.258",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.258.zip",
+  "sha256": "df3bf6c1c02dbc809e5332440ab0fd4d25c8169fe0d523bf3eb6d7aadabadec3",
+  "sig": "xLso5jvdSIHEBOM5iGvosH2yan4v8g41foj2I/ttAkN/D48hKvwKe00a/YwFSiln+1IaI1C/XR3pvjPms6EpBQ==",
+  "notes": "1.1.258: reaction success line no longer reported as a soft failure"
 }
