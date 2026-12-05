@@ -1,7 +1,7 @@
 {
-  "version": "1.1.253",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.253.zip",
-  "sha256": "d87cebeac30011767bc691ee12bac86ec93863b8ba21d266e36035bf511b514b",
-  "sig": "B/pmBe7bYgb1ufNahIqvsEBggDiALR+it2ec3OCIBuHhrF12v50vG6aHK8h4tQrTwQq5Dm2Di+R9PWEGSdDMDg==",
-  "notes": "Import: the picked folder is kept, folder order fixed, no UI freeze, the same device/UA/GPM is restored from Device Info, no double folders"
+  "version": "1.1.254",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.254.zip",
+  "sha256": "748b28aaa1b5f302cf5dc828d8ec688012d263e2244108b4ffa2b6b2e4e92ca7",
+  "sig": "d4WHRn6sDsEPe/a3Tvxs2LNJtTPKxFJXGGalpwBvmqKNuI18757SWUf4L11GPKxnO6xaJVjQAbKELopwJQp5Dw==",
+  "notes": "Names: no more '(20+) Facebook' (bad names cleared), Check Info: browser closes at the end, Digital creator friends count, new birthday page, windows open on home (no Not Found page), Passkey copy carries its Device Info inside (one Passkey column), mouse pause 12 s, GPM + passkey fixes"
 }
