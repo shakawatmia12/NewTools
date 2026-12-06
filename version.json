@@ -1,7 +1,7 @@
 {
-  "version": "1.1.259",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.259.zip",
-  "sha256": "0ca09caec8118a0d5bb8d47361f43894bc50f1b4d93af47a6fb9ab1e566fd335",
-  "sig": "SaU7mMtyMelgr/hQZ0TN1WRg9Gw7iBBUXHWCke1Ci7JBVWaDesPC7VH2H3sbglppuP7ecTaxazRkCoz69KOWBw==",
-  "notes": "1.1.259: Warm Up accounts friend each other (safe limits), Warm Up 282 appeal uses a photo"
+  "version": "1.1.260",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.260.zip",
+  "sha256": "d0297dc1c6514626858c856d75b30e095098b27f5f268183da692428e32b3b12",
+  "sig": "BZ3lYi56gm0b/MzQ+ByE5lTQZCQSsWlCu+kUvxxCsCFzvcEocX2HA2gviJPobNjLzLQntz6X2CfE1r0Fx185Bg==",
+  "notes": "1.1.260: relogin password box wait, ad-experience OK + Help tab close, Script thread pool, hang caps, GPM retry, passkey live status, ads created date"
 }
