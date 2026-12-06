@@ -1,7 +1,7 @@
 {
-  "version": "1.1.262",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.262.zip",
-  "sha256": "a0463a78fdb49e6f6b0e2fa28bbe41560b57600e9621422a181bd2c4fd7b1706",
-  "sig": "mGuNwwjKk8uCjV1ttEyvgiH8/67MRwdT1ljMr1lai8qQUVCuvrSe+JEVi0SJKQUH+TMLBIo6Yj/Tc7ItHFTRCw==",
-  "notes": "1.1.262: After Check Friend/Request read until the page settles (slow proxy), request 0 when none; 'Choose a way' list Continue + exit box; Trust this device; busy login form wait; HandyFreeTools extension"
+  "version": "1.1.263",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.263.zip",
+  "sha256": "59b10699a1e6f8f444830ddf829fb6f8b359ba28faf1b328bf3b3303ff634cc3",
+  "sig": "T1ca9EJ24WsBUNFYca3Sfc4Lo24aZkZI1EcKFaDuIpf2mAa1RKDKy1YXlyS5lG87k4fdiC69bISeAKIlVPfcBw==",
+  "notes": "1.1.263: Copy with Cookie keeps Device Info inside the cookie (one Cookie column); Import splits it back"
 }
