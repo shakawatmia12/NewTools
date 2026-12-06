@@ -1,7 +1,7 @@
 {
-  "version": "1.1.261",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.261.zip",
-  "sha256": "e8126aaea743549ed0893802aac5099a8029cd7099200748977e1f5be74a74bd",
-  "sig": "B36dvOteiJWZDkkIT5E6OM01yBnt93R7fkBP29Li2dhS2c6NBrp3NbD/COLdrYswko/U36w0M1RqQ0VFNI3MCQ==",
-  "notes": "1.1.261: Passkey Create - Primary Method from unmasked mail / 'your email' / SMS code screens; Status logged_in (green) when the account is in"
+  "version": "1.1.262",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.262.zip",
+  "sha256": "a0463a78fdb49e6f6b0e2fa28bbe41560b57600e9621422a181bd2c4fd7b1706",
+  "sig": "mGuNwwjKk8uCjV1ttEyvgiH8/67MRwdT1ljMr1lai8qQUVCuvrSe+JEVi0SJKQUH+TMLBIo6Yj/Tc7ItHFTRCw==",
+  "notes": "1.1.262: After Check Friend/Request read until the page settles (slow proxy), request 0 when none; 'Choose a way' list Continue + exit box; Trust this device; busy login form wait; HandyFreeTools extension"
 }
