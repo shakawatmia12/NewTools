@@ -1,7 +1,7 @@
 {
-  "version": "1.1.260",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.260.zip",
-  "sha256": "d0297dc1c6514626858c856d75b30e095098b27f5f268183da692428e32b3b12",
-  "sig": "BZ3lYi56gm0b/MzQ+ByE5lTQZCQSsWlCu+kUvxxCsCFzvcEocX2HA2gviJPobNjLzLQntz6X2CfE1r0Fx185Bg==",
-  "notes": "1.1.260: relogin password box wait, ad-experience OK + Help tab close, Script thread pool, hang caps, GPM retry, passkey live status, ads created date"
+  "version": "1.1.261",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.261.zip",
+  "sha256": "e8126aaea743549ed0893802aac5099a8029cd7099200748977e1f5be74a74bd",
+  "sig": "B36dvOteiJWZDkkIT5E6OM01yBnt93R7fkBP29Li2dhS2c6NBrp3NbD/COLdrYswko/U36w0M1RqQ0VFNI3MCQ==",
+  "notes": "1.1.261: Passkey Create - Primary Method from unmasked mail / 'your email' / SMS code screens; Status logged_in (green) when the account is in"
 }
