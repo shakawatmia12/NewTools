@@ -1,7 +1,7 @@
 {
-  "version": "1.1.263",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.263.zip",
-  "sha256": "59b10699a1e6f8f444830ddf829fb6f8b359ba28faf1b328bf3b3303ff634cc3",
-  "sig": "T1ca9EJ24WsBUNFYca3Sfc4Lo24aZkZI1EcKFaDuIpf2mAa1RKDKy1YXlyS5lG87k4fdiC69bISeAKIlVPfcBw==",
-  "notes": "1.1.263: Copy with Cookie keeps Device Info inside the cookie (one Cookie column); Import splits it back"
+  "version": "1.1.264",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.264.zip",
+  "sha256": "ce1c8007bb2775541574c8b234065acffdfdb199abad4a049544b0170d21fde3",
+  "sig": "FnzgVAS3q0u6jSUOntV4bjAnoU6htJzm+Y7u9HukkloFw4ASeY8+Wfsvp97D0uXdlXWiHe6vVoM3V2NF3YA7Cg==",
+  "notes": "1.1.264: HandyFreeTools extension - After Check reads Ads/BM/Pages through the extension (safe pace + 6h cooldown), FB code from mail button, 2FA re-check, BM/Page tools; passkey dead-key skip"
 }
