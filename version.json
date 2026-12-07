@@ -1,7 +1,7 @@
 {
-  "version": "1.1.274",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.274.zip",
-  "sha256": "b4225b6cbdf1d773b4f84e0453cd0a7c861094debc94786f9a7bcb1964271ef0",
-  "sig": "PvaGStFpypgLaldnhh+5z9PHFZBV/yexwX62Vo/xMoTcF9L6VdmoInt1+4fKAEmhzH+tla0EodmVr3/BHkXzAg==",
-  "notes": "Code from mail no longer missed: a masked address with a masked domain (f***r@m***.plus) is matched right, Page Admin + every code reader read the code from the account's other All Email mailbox; one page's old code is never reused on the next; code typed like a person. Includes 1.1.273 Move Page Admin fix."
+  "version": "1.1.275",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.275.zip",
+  "sha256": "c2bddfa3266564c0ff43d7df07810830a357bcb57a32dccc2f78da33dc8c9ec1",
+  "sig": "IHsG8+kEDpkegpZ7LkrvVqOHesfdD/PF05yz+ZV1GtqJ/iAABiceuBdBsKJIys5g+glSoP2lTj0EYhSqBcbsAA==",
+  "notes": "Warm Up: browser name change step, profile photo redraw retry + saved 282 face, cover always by interest; Page Info reactivates deactivated pages"
 }
