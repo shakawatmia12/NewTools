@@ -1,7 +1,7 @@
 {
-  "version": "1.1.269",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.269.zip",
-  "sha256": "754be82a6f7a7fe0c72c00540d398d55f0da0a167fa1295da514d7a43a77fc15",
-  "sig": "QIYeeqsSS7GNw+jZJdjyDHnRcJ7ekJiJG+IAQu4a0NO0uaNsUrXjEr/6qX/pwqsc/72ltS77nS5DdKk0qA5CBQ==",
-  "notes": "1.1.269: phone (ADB) and FB Lite feed/reels also sometimes scroll past 1-3 posts/reels like a person; fixes - e-mail code picker crash, GPM extension copy in use, settings read retry, Warm Up settings save off the UI thread, same reel/post looping, refused token logged as account state, relay network noise"
+  "version": "1.1.270",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.270.zip",
+  "sha256": "921bb3139c1309acf2cc91d64c33fc575275a07acc87f203dcd31a7e5acfb407",
+  "sig": "bcNrwgMdrjoZVVvJiaF8JF3XaesskNqKG/T58e4Py2cLIxrkmv5hkYC8GDpMuUQvQqnBg5hPOuyj1H+AcC98Aw==",
+  "notes": "1.1.270: Warm Up accounts friend each other every session (own safe day budget, confirmed every session) so friends keep growing; Mouse access (Web Mode) window now sometimes smaller / bigger / full screen in every task; Move Page Admin: code read from Inbox AND Spam, read from the real send time, max 3 codes per admin per run, a failed code retries after Facebook's gap, a code going to a phone number is never re-sent (any task)"
 }
