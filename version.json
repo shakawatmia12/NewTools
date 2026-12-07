@@ -1,7 +1,7 @@
 {
-  "version": "1.1.266",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.266.zip",
-  "sha256": "900d0d115625926f2729477ce571b8487735eb8fc1d3e9dd7eaec4f1e6000c41",
-  "sig": "evRL0giKeKyj70uZWdk1uauvNnmiG250lg8KwGlok8oODeojTGrDTXsBnHR6qIyxxYkYb1Ay+MklwfxtHsaRDQ==",
-  "notes": "1.1.266: GPM login - Chrome's own password/passkey list no longer covers the login form; UID/password checked before Log in; login-form fixes (saved-login chooser); 282 loading page; captcha adaptive; file-lock and RAM fixes"
+  "version": "1.1.267",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.267.zip",
+  "sha256": "664e3df9308cf63e93711d650bfeceaef3c3607ac22bffdc91d40b8592fa2776",
+  "sig": "V3VSrKyFYduns+sq0uUBS9nsRzQDZrwDonFzhMdYpeaL7MfLMuFBLO1q3hAfP83MDXJhqcY9gKFURRl3L7+ECQ==",
+  "notes": "1.1.267: app no longer freezes (Not Responding) on long Warm Up runs - memory cleanup moved off the hot path, frozen-garbage leak fixed, login listener removed after login, HFT extension read waits smartly; Script Management keeps the selected step after up/down"
 }
