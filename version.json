@@ -1,7 +1,7 @@
 {
-  "version": "1.1.273",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.273.zip",
-  "sha256": "ceee971c587bed2ca70af119b1a662d4b2f542b96b421738c1ab267c779daf27",
-  "sig": "LKSLyI4+DeKMxh2phhszZGtHCyWacjRjUwy6ATFegZd0+yqHkUsgDyhorXrba//R9RbqRRqNXGga8w2wWe/pDw==",
-  "notes": "Move Page Admin: admin UID accepts the page invite again (code only on first accept), then creator removes other admins and leaves; a 0-moved run is no longer shown as Done. All Email column + code from any account mail (1.1.272)."
+  "version": "1.1.274",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.274.zip",
+  "sha256": "b4225b6cbdf1d773b4f84e0453cd0a7c861094debc94786f9a7bcb1964271ef0",
+  "sig": "PvaGStFpypgLaldnhh+5z9PHFZBV/yexwX62Vo/xMoTcF9L6VdmoInt1+4fKAEmhzH+tla0EodmVr3/BHkXzAg==",
+  "notes": "Code from mail no longer missed: a masked address with a masked domain (f***r@m***.plus) is matched right, Page Admin + every code reader read the code from the account's other All Email mailbox; one page's old code is never reused on the next; code typed like a person. Includes 1.1.273 Move Page Admin fix."
 }
