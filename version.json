@@ -1,7 +1,7 @@
 {
-  "version": "1.1.268",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.268.zip",
-  "sha256": "9e91bc28d8314e8298beb081815f065cdac8c716123f493295d30cfb49b566b4",
-  "sig": "bVzQ5Wmzt4IHu4mwVvK1S1mL3fQ39xsbxacKR48EwOD/pkDdmk4nb8BqvhXZYYDrMCJCvAsPyAl9feXex9QWBQ==",
-  "notes": "1.1.268: new Warmup Details column (days, active days, total hours, today's sessions done/planned); a Page the app creates shows in Page Pro at once; with Mouse access the real hand sometimes resizes / maximizes the browser like a person and puts it back before close; newsfeed and reels now sometimes scroll past 1-3 posts/reels with only a glance (Task + Warm Up)"
+  "version": "1.1.269",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.269.zip",
+  "sha256": "754be82a6f7a7fe0c72c00540d398d55f0da0a167fa1295da514d7a43a77fc15",
+  "sig": "QIYeeqsSS7GNw+jZJdjyDHnRcJ7ekJiJG+IAQu4a0NO0uaNsUrXjEr/6qX/pwqsc/72ltS77nS5DdKk0qA5CBQ==",
+  "notes": "1.1.269: phone (ADB) and FB Lite feed/reels also sometimes scroll past 1-3 posts/reels like a person; fixes - e-mail code picker crash, GPM extension copy in use, settings read retry, Warm Up settings save off the UI thread, same reel/post looping, refused token logged as account state, relay network noise"
 }
