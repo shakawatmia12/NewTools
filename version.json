@@ -1,7 +1,7 @@
 {
-  "version": "1.1.264",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.264.zip",
-  "sha256": "ce1c8007bb2775541574c8b234065acffdfdb199abad4a049544b0170d21fde3",
-  "sig": "FnzgVAS3q0u6jSUOntV4bjAnoU6htJzm+Y7u9HukkloFw4ASeY8+Wfsvp97D0uXdlXWiHe6vVoM3V2NF3YA7Cg==",
-  "notes": "1.1.264: HandyFreeTools extension - After Check reads Ads/BM/Pages through the extension (safe pace + 6h cooldown), FB code from mail button, 2FA re-check, BM/Page tools; passkey dead-key skip"
+  "version": "1.1.265",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.265.zip",
+  "sha256": "a68470c63b00e6cdc7729e36ea2a30e4c815b3dc523a1983418d60ad50790a53",
+  "sig": "tcEnm6PyxucXT3UU7KT1GDhtVVZxydQR7nSb58qVXS3i+hYQQNL/RdNBpkwLLT8lTwWJWDn+UtKa9lqJOAgUDg==",
+  "notes": "1.1.265: Warm Up fills free window time; GPM windows start 4 at a time (were 1 by 1); reCAPTCHA audio waits for the audio + answer adaptively; m mode friend accept 'Open app' tab fixed; Warm Up bug fixes"
 }
