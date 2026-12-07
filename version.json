@@ -1,7 +1,7 @@
 {
-  "version": "1.1.270",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.270.zip",
-  "sha256": "921bb3139c1309acf2cc91d64c33fc575275a07acc87f203dcd31a7e5acfb407",
-  "sig": "bcNrwgMdrjoZVVvJiaF8JF3XaesskNqKG/T58e4Py2cLIxrkmv5hkYC8GDpMuUQvQqnBg5hPOuyj1H+AcC98Aw==",
-  "notes": "1.1.270: Warm Up accounts friend each other every session (own safe day budget, confirmed every session) so friends keep growing; Mouse access (Web Mode) window now sometimes smaller / bigger / full screen in every task; Move Page Admin: code read from Inbox AND Spam, read from the real send time, max 3 codes per admin per run, a failed code retries after Facebook's gap, a code going to a phone number is never re-sent (any task)"
+  "version": "1.1.271",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.271.zip",
+  "sha256": "6aeff6e98bb01473f89b97e1f1f1174d467fa0500b40093c891591f9094f5a38",
+  "sig": "DZRWj8basVxvGu6qr+azAW/tJCK8TFBPKVOQ8mlWTxe85yAOrTqFzHTNacm31iyQz/U58PsovKeZmG6K1EYKBw==",
+  "notes": "1.1.271: After Check waits out Facebook's loading splash (friend requests/friends), mutual-only friends page = other session, Move Page Admin closed-window not a fail, login activity read before tapping, newsfeed ends when only handled posts come back"
 }
