@@ -1,7 +1,7 @@
 {
-  "version": "1.1.265",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.265.zip",
-  "sha256": "a68470c63b00e6cdc7729e36ea2a30e4c815b3dc523a1983418d60ad50790a53",
-  "sig": "tcEnm6PyxucXT3UU7KT1GDhtVVZxydQR7nSb58qVXS3i+hYQQNL/RdNBpkwLLT8lTwWJWDn+UtKa9lqJOAgUDg==",
-  "notes": "1.1.265: Warm Up fills free window time; GPM windows start 4 at a time (were 1 by 1); reCAPTCHA audio waits for the audio + answer adaptively; m mode friend accept 'Open app' tab fixed; Warm Up bug fixes"
+  "version": "1.1.266",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.266.zip",
+  "sha256": "900d0d115625926f2729477ce571b8487735eb8fc1d3e9dd7eaec4f1e6000c41",
+  "sig": "evRL0giKeKyj70uZWdk1uauvNnmiG250lg8KwGlok8oODeojTGrDTXsBnHR6qIyxxYkYb1Ay+MklwfxtHsaRDQ==",
+  "notes": "1.1.266: GPM login - Chrome's own password/passkey list no longer covers the login form; UID/password checked before Log in; login-form fixes (saved-login chooser); 282 loading page; captcha adaptive; file-lock and RAM fixes"
 }
