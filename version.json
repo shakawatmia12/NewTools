@@ -1,7 +1,7 @@
 {
-  "version": "1.1.267",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.267.zip",
-  "sha256": "664e3df9308cf63e93711d650bfeceaef3c3607ac22bffdc91d40b8592fa2776",
-  "sig": "V3VSrKyFYduns+sq0uUBS9nsRzQDZrwDonFzhMdYpeaL7MfLMuFBLO1q3hAfP83MDXJhqcY9gKFURRl3L7+ECQ==",
-  "notes": "1.1.267: app no longer freezes (Not Responding) on long Warm Up runs - memory cleanup moved off the hot path, frozen-garbage leak fixed, login listener removed after login, HFT extension read waits smartly; Script Management keeps the selected step after up/down"
+  "version": "1.1.268",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.268.zip",
+  "sha256": "9e91bc28d8314e8298beb081815f065cdac8c716123f493295d30cfb49b566b4",
+  "sig": "bVzQ5Wmzt4IHu4mwVvK1S1mL3fQ39xsbxacKR48EwOD/pkDdmk4nb8BqvhXZYYDrMCJCvAsPyAl9feXex9QWBQ==",
+  "notes": "1.1.268: new Warmup Details column (days, active days, total hours, today's sessions done/planned); a Page the app creates shows in Page Pro at once; with Mouse access the real hand sometimes resizes / maximizes the browser like a person and puts it back before close; newsfeed and reels now sometimes scroll past 1-3 posts/reels with only a glance (Task + Warm Up)"
 }
