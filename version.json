@@ -1,7 +1,7 @@
 {
-  "version": "1.1.272",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.272.zip",
-  "sha256": "1a7998009209e1f5aa04691d7f713cf9f006580fb04464ec6f6aee167e77da39",
-  "sig": "p6b5LLR+nO2oXKuWZNvgsEr63ZLhgFV5bXihwB7eS/JZ4hkg/7P1samZq2HrlDqPMPFi3hpqCq3qf8DDp0CIBA==",
-  "notes": "All Email column (every mail + number on the account) and codes read from any of the account's readable mails; add-friend block box, covered Confirm button, captcha false 'solved', expired 2FA step restarts login, login page network, After Check checkpoint/network, HFT business page"
+  "version": "1.1.273",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.273.zip",
+  "sha256": "ceee971c587bed2ca70af119b1a662d4b2f542b96b421738c1ab267c779daf27",
+  "sig": "LKSLyI4+DeKMxh2phhszZGtHCyWacjRjUwy6ATFegZd0+yqHkUsgDyhorXrba//R9RbqRRqNXGga8w2wWe/pDw==",
+  "notes": "Move Page Admin: admin UID accepts the page invite again (code only on first accept), then creator removes other admins and leaves; a 0-moved run is no longer shown as Done. All Email column + code from any account mail (1.1.272)."
 }
