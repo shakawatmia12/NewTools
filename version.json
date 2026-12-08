@@ -1,7 +1,7 @@
 {
-  "version": "1.1.281",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.281.zip",
-  "sha256": "408cbb843c5f47cad62ec4c109b140b4a468ba242d50a35c27333328027d266d",
-  "sig": "7famXL9XoptAhzLv4cGtqseUfPY8hjZTxZ4EkdZtcez70wquvGssvJB5yycJCtIP1GoyA6AX5o9b4LOlUp9kBw==",
-  "notes": "1.1.281: no second security check on an account whose code path is dead (phone-only/unreadable mail); code resend waits for late mail (also Page accept); 2FA types password, presses Get started, switches FB to English; UI no long freeze while you use it; Hotmail stops repeat sign-in; GPM waits for its port; window: hand-drag full screen and back, own size per account, size remembered across steps, soft resize when Mouse access off; Move Page Admin returns to the profile if it slipped into a Page; Primary Method English + Facebook account pick; fewer false GitHub reports"
+  "version": "1.1.282",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.282.zip",
+  "sha256": "d530b128ec97a4574c99e52526d5682b02e3ee78184baaa5209ac195fcdc2efa",
+  "sig": "MniQ9cnFg5W6qvZJTer2KJo0MwwX/bNkM5Fmb+EhyjEpsmEfwigiaggxOQAmk++VHJc7lEIYF4w0gplye1+BBw==",
+  "notes": "1.1.282: Arkose captcha reloads only its own frame when the puzzle never loads (slow proxy); login uses the saved passkey first, then the browser's saved UID + password (nothing typed); Bookmark Business opens after 'Continue with Facebook', Hotmail bookmark signs in to the inbox; account tables repaint paced by their real cost on a busy PC (fewer long UI freezes)"
 }
