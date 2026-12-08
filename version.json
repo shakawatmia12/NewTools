@@ -1,7 +1,7 @@
 {
-  "version": "1.1.275",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.275.zip",
-  "sha256": "c2bddfa3266564c0ff43d7df07810830a357bcb57a32dccc2f78da33dc8c9ec1",
-  "sig": "IHsG8+kEDpkegpZ7LkrvVqOHesfdD/PF05yz+ZV1GtqJ/iAABiceuBdBsKJIys5g+glSoP2lTj0EYhSqBcbsAA==",
-  "notes": "Warm Up: browser name change step, profile photo redraw retry + saved 282 face, cover always by interest; Page Info reactivates deactivated pages"
+  "version": "1.1.276",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.276.zip",
+  "sha256": "744a1912fab15d4a6511701a1dcedd984d5bb7f1fff2be5b04b05cb1b135b21f",
+  "sig": "Fb4PAdprQNUUcgVzGF4cIOHN1zsPXrxWkm6asWB1zSdf1P59UnPRi3GTHCaST4wMvza1/2yy4X6nbn0S4fz6Dw==",
+  "notes": "Warm Up dedicated niches now side-aware (money/football/genz + gated party niches, non-political engagement): per-account side interests, pages and lines; plus add-friend block/confirm read, covered-button uncover, stale login-flow and After Check checkpoint-state fixes."
 }
