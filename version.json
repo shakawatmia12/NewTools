@@ -1,7 +1,7 @@
 {
-  "version": "1.1.276",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.276.zip",
-  "sha256": "744a1912fab15d4a6511701a1dcedd984d5bb7f1fff2be5b04b05cb1b135b21f",
-  "sig": "Fb4PAdprQNUUcgVzGF4cIOHN1zsPXrxWkm6asWB1zSdf1P59UnPRi3GTHCaST4wMvza1/2yy4X6nbn0S4fz6Dw==",
-  "notes": "Warm Up dedicated niches now side-aware (money/football/genz + gated party niches, non-political engagement): per-account side interests, pages and lines; plus add-friend block/confirm read, covered-button uncover, stale login-flow and After Check checkpoint-state fixes."
+  "version": "1.1.277",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.277.zip",
+  "sha256": "1c2cb632fd76d1dd9e510eaf0938920a9eb8ac51d90b3030986888c42f918bdd",
+  "sig": "w+doz2UP5lx95HMObzTeT/T4AQVHDdhomeaqoTo4b+VbUn34hR9OoVMNjBrPvpAfPzhP9UsMrgWG64P8ZnC0Aw==",
+  "notes": "Move Page Admin: 'Invitation accepted' read as accepted; creator checks the Page's access list before failing, then removes others and leaves"
 }
