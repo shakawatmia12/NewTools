@@ -1,7 +1,7 @@
 {
-  "version": "1.1.278",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.278.zip",
-  "sha256": "15b36656eb342570abd38214579716955e6db275af088c46a7ef59b1cefb8d41",
-  "sig": "Wel2FHHAOx1BMH1XQfm166xvqYfTYiY509+f2cQa2nFXvYuu8DrurBIUQj1fSZjFVNSxdBHCNBuBzvZyK0EcBw==",
-  "notes": "1.1.278: manual browser windows (GPM / emu2 / all) can pick photos & videos from the PC; Move Page Admin no longer wastes time re-checking a taken invite; Mail Info reads MaxCare client id | refresh token as Hotmail token"
+  "version": "1.1.279",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.279.zip",
+  "sha256": "bdd1c4fe9aec4f5073fc9c9a8aa2a39c808b7620dd22f0c64bfbb7f90fa912b6",
+  "sig": "gX6rQSp3U/4Q8poHDoY0VThaCaAW2dUa9AZMy0R/rsG1kSPGcckcfyp39ls3ZLP2vRJD+oq89p81wTxS4TitAA==",
+  "notes": "1.1.279: Check Primary Method fixed (browser = screens only, 2FA-off 'Get started', contact info never sets Primary, locked accounts go red), All Email webmail codes, 2FA/passkey wait + done/failed counts, Note column + Update Note + double-click cell edit"
 }
