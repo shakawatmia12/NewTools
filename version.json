@@ -1,7 +1,7 @@
 {
-  "version": "1.1.280",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.280.zip",
-  "sha256": "881c80a0fb82fa23bbe159ca1317579a241d31cdf51d3b1b14c6ef47da6d5ca0",
-  "sig": "b6/UNNaPRKwTs2h5Xoz47/Eyn1C1wZ8dDPP7TQwaDBCQkU/HUxnMzn7glGKgpaeBczZsGXaA28OYLhqftKtCCQ==",
-  "notes": "1.1.280: Check > Check Passkey (working / dead in Status Detail, no browser, no login), Passkey Create keeps a working passkey and replaces a dead one, After Check: Email ticked also checks Primary Method, Name / Gender / Birthday update when changed"
+  "version": "1.1.281",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.281.zip",
+  "sha256": "408cbb843c5f47cad62ec4c109b140b4a468ba242d50a35c27333328027d266d",
+  "sig": "7famXL9XoptAhzLv4cGtqseUfPY8hjZTxZ4EkdZtcez70wquvGssvJB5yycJCtIP1GoyA6AX5o9b4LOlUp9kBw==",
+  "notes": "1.1.281: no second security check on an account whose code path is dead (phone-only/unreadable mail); code resend waits for late mail (also Page accept); 2FA types password, presses Get started, switches FB to English; UI no long freeze while you use it; Hotmail stops repeat sign-in; GPM waits for its port; window: hand-drag full screen and back, own size per account, size remembered across steps, soft resize when Mouse access off; Move Page Admin returns to the profile if it slipped into a Page; Primary Method English + Facebook account pick; fewer false GitHub reports"
 }
