@@ -1,7 +1,7 @@
 {
-  "version": "1.1.279",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.279.zip",
-  "sha256": "bdd1c4fe9aec4f5073fc9c9a8aa2a39c808b7620dd22f0c64bfbb7f90fa912b6",
-  "sig": "gX6rQSp3U/4Q8poHDoY0VThaCaAW2dUa9AZMy0R/rsG1kSPGcckcfyp39ls3ZLP2vRJD+oq89p81wTxS4TitAA==",
-  "notes": "1.1.279: Check Primary Method fixed (browser = screens only, 2FA-off 'Get started', contact info never sets Primary, locked accounts go red), All Email webmail codes, 2FA/passkey wait + done/failed counts, Note column + Update Note + double-click cell edit"
+  "version": "1.1.280",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.280.zip",
+  "sha256": "881c80a0fb82fa23bbe159ca1317579a241d31cdf51d3b1b14c6ef47da6d5ca0",
+  "sig": "b6/UNNaPRKwTs2h5Xoz47/Eyn1C1wZ8dDPP7TQwaDBCQkU/HUxnMzn7glGKgpaeBczZsGXaA28OYLhqftKtCCQ==",
+  "notes": "1.1.280: Check > Check Passkey (working / dead in Status Detail, no browser, no login), Passkey Create keeps a working passkey and replaces a dead one, After Check: Email ticked also checks Primary Method, Name / Gender / Birthday update when changed"
 }
