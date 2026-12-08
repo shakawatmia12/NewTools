@@ -1,7 +1,7 @@
 {
-  "version": "1.1.277",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.277.zip",
-  "sha256": "1c2cb632fd76d1dd9e510eaf0938920a9eb8ac51d90b3030986888c42f918bdd",
-  "sig": "w+doz2UP5lx95HMObzTeT/T4AQVHDdhomeaqoTo4b+VbUn34hR9OoVMNjBrPvpAfPzhP9UsMrgWG64P8ZnC0Aw==",
-  "notes": "Move Page Admin: 'Invitation accepted' read as accepted; creator checks the Page's access list before failing, then removes others and leaves"
+  "version": "1.1.278",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.278.zip",
+  "sha256": "15b36656eb342570abd38214579716955e6db275af088c46a7ef59b1cefb8d41",
+  "sig": "Wel2FHHAOx1BMH1XQfm166xvqYfTYiY509+f2cQa2nFXvYuu8DrurBIUQj1fSZjFVNSxdBHCNBuBzvZyK0EcBw==",
+  "notes": "1.1.278: manual browser windows (GPM / emu2 / all) can pick photos & videos from the PC; Move Page Admin no longer wastes time re-checking a taken invite; Mail Info reads MaxCare client id | refresh token as Hotmail token"
 }
