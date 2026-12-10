@@ -1,7 +1,7 @@
 {
-  "version": "1.1.283",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.283.zip",
-  "sha256": "689f11b060bc1c65826045e75859f99d2f6b56ced2cbbbde40580234a84eb9ac",
-  "sig": "LuBEV+jIdPqv7vP6K6aRyDg+4dJRwOya0Z7ztyjocXgCBuam8t2lpEZ0s/PSKc94bPTxEvl9+jXLDrUtdfFzDA==",
-  "notes": "1.1.283: Account Info opens and stays smooth with 100k-500k accounts (no more UI freezes, faster start); ADB folders + Move to folder for phones and emulators; Emulator list and Delete fixed; Create window Emulator tab gets the ADB right-click menu; FB Lite 523; 2FA setup after creating an account on an emulator"
+  "version": "1.1.284",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.284.zip",
+  "sha256": "e9b9e7efb8041a50476f375abb8d4f433135f4729871379bd4220d87e6bbae49",
+  "sig": "x53nT8RY6skFXdGyPp0yzcsahPIIIgx0N161Isny4YCkhNaFwuWgg/WQZeWo1IMI1M3atBMM8KCG8vj2a8W0CQ==",
+  "notes": "1.1.284: FB Lite 523 now runs on emulators (new emulators support its 32-bit build; Android's 'not compatible' box pressed automatically); emulator account create tested live"
 }
