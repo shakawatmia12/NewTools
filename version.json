@@ -1,7 +1,7 @@
 {
-  "version": "1.1.282",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.282.zip",
-  "sha256": "d530b128ec97a4574c99e52526d5682b02e3ee78184baaa5209ac195fcdc2efa",
-  "sig": "MniQ9cnFg5W6qvZJTer2KJo0MwwX/bNkM5Fmb+EhyjEpsmEfwigiaggxOQAmk++VHJc7lEIYF4w0gplye1+BBw==",
-  "notes": "1.1.282: Arkose captcha reloads only its own frame when the puzzle never loads (slow proxy); login uses the saved passkey first, then the browser's saved UID + password (nothing typed); Bookmark Business opens after 'Continue with Facebook', Hotmail bookmark signs in to the inbox; account tables repaint paced by their real cost on a busy PC (fewer long UI freezes)"
+  "version": "1.1.283",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.283.zip",
+  "sha256": "689f11b060bc1c65826045e75859f99d2f6b56ced2cbbbde40580234a84eb9ac",
+  "sig": "LuBEV+jIdPqv7vP6K6aRyDg+4dJRwOya0Z7ztyjocXgCBuam8t2lpEZ0s/PSKc94bPTxEvl9+jXLDrUtdfFzDA==",
+  "notes": "1.1.283: Account Info opens and stays smooth with 100k-500k accounts (no more UI freezes, faster start); ADB folders + Move to folder for phones and emulators; Emulator list and Delete fixed; Create window Emulator tab gets the ADB right-click menu; FB Lite 523; 2FA setup after creating an account on an emulator"
 }
