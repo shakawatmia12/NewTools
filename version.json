@@ -1,7 +1,7 @@
 {
-  "version": "1.1.284",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.284.zip",
-  "sha256": "e9b9e7efb8041a50476f375abb8d4f433135f4729871379bd4220d87e6bbae49",
-  "sig": "x53nT8RY6skFXdGyPp0yzcsahPIIIgx0N161Isny4YCkhNaFwuWgg/WQZeWo1IMI1M3atBMM8KCG8vj2a8W0CQ==",
-  "notes": "1.1.284: FB Lite 523 now runs on emulators (new emulators support its 32-bit build; Android's 'not compatible' box pressed automatically); emulator account create tested live"
+  "version": "1.1.285",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.285.zip",
+  "sha256": "efd6e709179752d20b523f0ce44c951375d1738e8673cdc24e69acb969f7510d",
+  "sig": "qqTuC7lOq33eCHZGzBeTUhVEd013Pu4/M/Co5jridcR2OOlDsr8YXLgXQzi1r722WOpY9MyI+/8V5utm9xVgCg==",
+  "notes": "1.1.285: Meta signup (number too) goes through meta.ai / meta.com; No Verify accounts shown + cookie saved; real UID from the cookie at once; Delete Chrome Profile also deletes the GPM profile + saved cookies; AutoLogin by saved password written to the log; emulator create proxy fix"
 }
