@@ -1,7 +1,7 @@
 {
-  "version": "1.1.287",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.287.zip",
-  "sha256": "baffa3d42391162e873d0c5d17026751d26df2b313c43d69b7fcb19c420437d7",
-  "sig": "UO9XhxKPR+jh2g3Px1kTMyV1eat82wsWVsuKcr4MgRrabWO8qElhCAH3GQGoXDqCu6L6aPZjZUz02gazvA1WAA==",
-  "notes": "HFT extension: Working dialog fix, Deactivate in Ads tools, Login details card (UID/pass/2FA/email), 2FA true-time fix; 12-11 bug pass (cookie/dbln guards, chooser, afad, claim race, face, GitHub fixes)"
+  "version": "1.1.288",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.288.zip",
+  "sha256": "4abd2b52eba5cd8300dec4e40cecd7a22f50d29f65364636f514e7cfb119454a",
+  "sig": "hD8piJNQrF3BOrAJ2PBUM9o5jCk6EO5bzksfd4hdBghAKqaVcaESz3E0Eqdig85zigqSEK25BAdZt7bBkEWpBQ==",
+  "notes": "HFT: all BM create types (BM50/BM350/BM2500/BM verify/...); Device Info restore fix; AutoLogin log; owner pending Add Friend; Deleted Accounts search fast"
 }
