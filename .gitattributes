@@ -288,3 +288,4 @@ update_v1.1.283.zip filter=lfs diff=lfs merge=lfs -text
 update_v1.1.284.zip filter=lfs diff=lfs merge=lfs -text
 update_v1.1.285.zip filter=lfs diff=lfs merge=lfs -text
 update_v1.1.286.zip filter=lfs diff=lfs merge=lfs -text
+update_v1.1.287.zip filter=lfs diff=lfs merge=lfs -text
