@@ -1,7 +1,7 @@
 {
-  "version": "1.1.285",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.285.zip",
-  "sha256": "efd6e709179752d20b523f0ce44c951375d1738e8673cdc24e69acb969f7510d",
-  "sig": "qqTuC7lOq33eCHZGzBeTUhVEd013Pu4/M/Co5jridcR2OOlDsr8YXLgXQzi1r722WOpY9MyI+/8V5utm9xVgCg==",
-  "notes": "1.1.285: Meta signup (number too) goes through meta.ai / meta.com; No Verify accounts shown + cookie saved; real UID from the cookie at once; Delete Chrome Profile also deletes the GPM profile + saved cookies; AutoLogin by saved password written to the log; emulator create proxy fix"
+  "version": "1.1.286",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.286.zip",
+  "sha256": "9b420af16f46f9e5d7c269f454b726ed585154d95f12d9fa07bc0f32a921a8e1",
+  "sig": "wASWqUnJ4bxz8f5L30tDy+fvh4XNJU6Zo3fMPv7O3zJ8wLcPdXrGLlQvKXEGv1BODLZkPD4ec/cxZxQNEN+2CQ==",
+  "notes": "1.1.286: Delete Account works on any number of accounts at once (50k-500k deleted in about a minute, the app doesn't freeze)"
 }
