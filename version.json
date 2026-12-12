@@ -1,7 +1,7 @@
 {
-  "version": "1.1.288",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.288.zip",
-  "sha256": "4abd2b52eba5cd8300dec4e40cecd7a22f50d29f65364636f514e7cfb119454a",
-  "sig": "hD8piJNQrF3BOrAJ2PBUM9o5jCk6EO5bzksfd4hdBghAKqaVcaESz3E0Eqdig85zigqSEK25BAdZt7bBkEWpBQ==",
-  "notes": "HFT: all BM create types (BM50/BM350/BM2500/BM verify/...); Device Info restore fix; AutoLogin log; owner pending Add Friend; Deleted Accounts search fast"
+  "version": "1.1.289",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.289.zip",
+  "sha256": "c0c647718cff4ffb8074515a7265cc8c135666105c958df8a7aa0c85e25bf24c",
+  "sig": "wJV1hn35cNxob9oAuZeicnFKxFu5BXbjnjavqxtpiJn8Y7TebaypKjrbHVRpV5mWPzoKrfMnJZx0jZZplGBHAA==",
+  "notes": "HFT: Deactivate + create new ad account, Reopen (BM), Page create fixed (new Facebook request), country code from Facebook primary location, USD value next to other currencies, Create BM gmail autofill, partner links direct, 2FA re-check on the new Facebook page, sync re-reads emptied lists"
 }
