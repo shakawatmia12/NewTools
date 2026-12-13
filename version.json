@@ -1,7 +1,7 @@
 {
-  "version": "1.1.295",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.295/update_v1.1.295.zip",
-  "sha256": "8cae7ee6c770f7a0b48f6d6bde0eda96b13b617cf2ce83d54b1e1860039b53d7",
-  "sig": "aJmyxKselY+eUQXfk/nmJF/CTo20CeBS2XbRi2Lm8eZs85gKb9jdt/+qY7i1+cHlYINJsHY1WgP239ekcCBHCg==",
-  "notes": "PC move keeps login + device (EMU2 + GPM); browsers closed on exit/update; orphan sweep at start"
+  "version": "1.1.296",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.296/update_v1.1.296.zip",
+  "sha256": "0c9771f8db9acab996ba7cc464dc6760ff07693c3792eb164b453910aa4ff47a",
+  "sig": "6Y2wqqAWDCCNvqrqEQKeHbUZeKixEHEQxHFpRDgAUs7KkJAPPF3r3/QZC2TAQQ0a96jHUC2iofOtXynhQCSmDQ==",
+  "notes": "Logged-out accounts read from the screen in every task (real reason instead of 'button not found'); Check Update button blinks on a new update"
 }
