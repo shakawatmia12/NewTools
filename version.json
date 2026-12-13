@@ -1,7 +1,7 @@
 {
-  "version": "1.1.293",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.293/update_v1.1.293.zip",
-  "sha256": "3dadd1d323a368af410072dc2b902196ec543c3cd2740da3a399062a7955fb92",
-  "sig": "Q/luMSUHE1P8gWGA6SeZtWtWLB7TPfPCbKGDkzxjNHtSEDhfxOLP4/M2BTXADoK6LaiM0HkIemFTcQmATikNBA==",
-  "notes": "RAM freed while tasks run (closed browsers no longer pile up); short clear end status for 282 + Script; All Email Primary sticker from the known Primary Method"
+  "version": "1.1.294",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.294/update_v1.1.294.zip",
+  "sha256": "5264eea8b980b917886b43338a6d0ef7380568c166da223004a6e811429aff1e",
+  "sig": "XKBzCAtFk5WTxY/aEmy+nyttaMq2ROqTfNAuRTRhnxSXOD6R+7OGV+bhyc40mSRmv6A3V/KUupgT9bH7GfzBCA==",
+  "notes": "HandyFreeTools extension: Pages show the Page creation date (table, CSV, details) and send it to the app's Page Pro cell"
 }
