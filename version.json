@@ -1,7 +1,7 @@
 {
-  "version": "1.1.292",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.292.zip",
-  "sha256": "fceae49c896c22b3699724117302a0548ccbc0d5fad137e1e4134730483e3b0d",
-  "sig": "3u3z2r/jhNGDW9khy5vjWMsBLusbIKzUZUE2QvYELMl2z0upYtmXRDedE5rtSjdlZUxrdwTcEUljgnaMYHDiAg==",
-  "notes": "Low RAM: app frees memory by itself when idle (was 1-3.5 GB); 282 check stops at once on 'Upload your ID' and 'Enter an email address' screens (status says why, window closes); any 282 screen the tool can't press stops after 2 refreshes; 282 screens reach GitHub with a screenshot"
+  "version": "1.1.293",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.293/update_v1.1.293.zip",
+  "sha256": "3dadd1d323a368af410072dc2b902196ec543c3cd2740da3a399062a7955fb92",
+  "sig": "Q/luMSUHE1P8gWGA6SeZtWtWLB7TPfPCbKGDkzxjNHtSEDhfxOLP4/M2BTXADoK6LaiM0HkIemFTcQmATikNBA==",
+  "notes": "RAM freed while tasks run (closed browsers no longer pile up); short clear end status for 282 + Script; All Email Primary sticker from the known Primary Method"
 }
