@@ -1,7 +1,7 @@
 {
-  "version": "1.1.289",
-  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.289.zip",
-  "sha256": "c0c647718cff4ffb8074515a7265cc8c135666105c958df8a7aa0c85e25bf24c",
-  "sig": "wJV1hn35cNxob9oAuZeicnFKxFu5BXbjnjavqxtpiJn8Y7TebaypKjrbHVRpV5mWPzoKrfMnJZx0jZZplGBHAA==",
-  "notes": "HFT: Deactivate + create new ad account, Reopen (BM), Page create fixed (new Facebook request), country code from Facebook primary location, USD value next to other currencies, Create BM gmail autofill, partner links direct, 2FA re-check on the new Facebook page, sync re-reads emptied lists"
+  "version": "1.1.290",
+  "url": "https://media.githubusercontent.com/media/shakawatmia12/NewTools/main/update_v1.1.290.zip",
+  "sha256": "a9e66673d1f3eb26ed7e12741aa0772a7110d9102999a78b4bb867d8862f3b2b",
+  "sig": "4P0RqRbT06VKE9Ka+KlZopEwBSt/PVobLDm9VseUK6FlT9gk+3VugvkYSqX/DyhxlnubPcGhm3c60H+/URBeCg==",
+  "notes": "Free reCAPTCHA picture solver on this PC (no OMO key / OMO balance out / OMO no answer), web + m + GPM; 'automated queries' stops fast + one reload for pictures; reCAPTCHA fails to GitHub; peers' Arkose/ads/UID-check fixes"
 }
