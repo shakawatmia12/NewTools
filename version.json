@@ -1,7 +1,7 @@
 {
-  "version": "1.1.296",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.296/update_v1.1.296.zip",
-  "sha256": "0c9771f8db9acab996ba7cc464dc6760ff07693c3792eb164b453910aa4ff47a",
-  "sig": "6Y2wqqAWDCCNvqrqEQKeHbUZeKixEHEQxHFpRDgAUs7KkJAPPF3r3/QZC2TAQQ0a96jHUC2iofOtXynhQCSmDQ==",
-  "notes": "Logged-out accounts read from the screen in every task (real reason instead of 'button not found'); Check Update button blinks on a new update"
+  "version": "1.1.297",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.297/update_v1.1.297.zip",
+  "sha256": "d9a1189a735ac50e71eae4653926b640145b7af16b7378f4af38690ae536abd2",
+  "sig": "zgM1OUHEVXGJWZs8gaZaBZHeUwZeCHcOucbsFxXz1TA8Zm73trLQWpTLSrnF6cns9ULVP65Bn0+98qPeWlN9BQ==",
+  "notes": "1.1.297: login windows no longer sit idle - 2FA app-code screen in any language gets the code typed; other-language 'approve on another device' screen goes Try another way -> Authentication app; Open Browser windows that end on a known wall close at once and are reported to GitHub"
 }
