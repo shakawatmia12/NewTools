@@ -1,7 +1,7 @@
 {
-  "version": "1.1.294",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.294/update_v1.1.294.zip",
-  "sha256": "5264eea8b980b917886b43338a6d0ef7380568c166da223004a6e811429aff1e",
-  "sig": "XKBzCAtFk5WTxY/aEmy+nyttaMq2ROqTfNAuRTRhnxSXOD6R+7OGV+bhyc40mSRmv6A3V/KUupgT9bH7GfzBCA==",
-  "notes": "HandyFreeTools extension: Pages show the Page creation date (table, CSV, details) and send it to the app's Page Pro cell"
+  "version": "1.1.295",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.295/update_v1.1.295.zip",
+  "sha256": "8cae7ee6c770f7a0b48f6d6bde0eda96b13b617cf2ce83d54b1e1860039b53d7",
+  "sig": "aJmyxKselY+eUQXfk/nmJF/CTo20CeBS2XbRi2Lm8eZs85gKb9jdt/+qY7i1+cHlYINJsHY1WgP239ekcCBHCg==",
+  "notes": "PC move keeps login + device (EMU2 + GPM); browsers closed on exit/update; orphan sweep at start"
 }
