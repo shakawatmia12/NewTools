@@ -1,7 +1,7 @@
 {
-  "version": "1.1.298",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.298/update_v1.1.298.zip",
-  "sha256": "1a4142b3cb355ded711124db33de14e758427119a6487201ef9601f074c8c19f",
-  "sig": "bEkzsq3wOBNgDR9TQyYjWJFX864HS5hXChQVR3jPNzg/d95ioasRKluAoxVDarwzmv7q1Yuc4ekTMRD9cfQGDA==",
-  "notes": "Login fixes: 2FA follow, password dialog, saved-profile Continue, Arkose naming, cookie wall, restore No remembered, passkey false pass, '/' in page names; Warm Up profile photo, friend mates, geo"
+  "version": "1.1.299",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.299/update_v1.1.299.zip",
+  "sha256": "352f87a100f6c03eebbdba83687909c13cc82ea8a8bd58c67c5a37b778b74acc",
+  "sig": "2Wt9R6Jss6OPykpS8qz79oRHfgoDe4AMKqW4XKH+tAn/tlYwj4lYZ7nvvEKIB3JlQADzbHnYACL390J3fde1Dg==",
+  "notes": "UI lag + RAM fix, Hide Browser, video pause in parked windows, story post fix"
 }
