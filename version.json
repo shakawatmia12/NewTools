@@ -1,7 +1,7 @@
 {
-  "version": "1.1.301",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.301/update_v1.1.301.zip",
-  "sha256": "0a37207f62b9f9f30d26a9e8e410b940ac6509aeddecbf358802be542a1bc6cd",
-  "sig": "F/nwgHeSIepzkT2kYMBw/Nfvz25EPH73c4c4QmrSD+q+DStu7acRa0aB+LIs6JoCQ79kZLnQi089EuKGmsGVAg==",
-  "notes": "UI freeze and RAM fixes (account list, Account Info, memory sweep), hung tab no longer costs 90 s per call, Arkose login watch, Login With Browser follows Hide Browser, many login/2FA/checkpoint/After Check/Passkey/Warm Up screen fixes from GitHub."
+  "version": "1.1.302",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.302/update_v1.1.302.zip",
+  "sha256": "cfa058b10064e1bd5eec3e638d998f5395b0b1a5d0ab3d5af17f03b6daab2f7c",
+  "sig": "6u6VhZYsd9jeMKCJVSomUfiZRqgC4Fpx2MlprW+ujorPeVkMj5BZtWfV+l9YV/VtwaAPCR0lEItf+5HbiH4HCA==",
+  "notes": "1.1.302: Hide Browser fixed for all tasks in Web/M mode on EMU2 and GPM (full window, scroll, Run Script, Stop); web tab hang stops at once; UI load read off the UI thread; 70+ GitHub bug fixes"
 }
