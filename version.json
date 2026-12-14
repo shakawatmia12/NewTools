@@ -1,7 +1,7 @@
 {
-  "version": "1.1.299",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.299/update_v1.1.299.zip",
-  "sha256": "352f87a100f6c03eebbdba83687909c13cc82ea8a8bd58c67c5a37b778b74acc",
-  "sig": "2Wt9R6Jss6OPykpS8qz79oRHfgoDe4AMKqW4XKH+tAn/tlYwj4lYZ7nvvEKIB3JlQADzbHnYACL390J3fde1Dg==",
-  "notes": "UI lag + RAM fix, Hide Browser, video pause in parked windows, story post fix"
+  "version": "1.1.300",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.300/update_v1.1.300.zip",
+  "sha256": "e45d5ed1df7cdb4dd66f77865f964853c0711206eb8cd7f3cf0d2f8894719f6f",
+  "sig": "/Aun1JfCig+Toh9o/7JHy07W/PxWpU7d+1Xo7comA0GxyZQ5WUiIEMaiGWWH+rW/2WmAHhSOeNlVfuPOZTN+DA==",
+  "notes": "Stuck/idle task browser now auto-closes after 5 min of nothing happening, so its slot frees and the next account opens (reported to GitHub). Run Script now unticks every account when its script ends (skipped, Page task, Break-only too)."
 }
