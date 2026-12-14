@@ -1,7 +1,7 @@
 {
-  "version": "1.1.300",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.300/update_v1.1.300.zip",
-  "sha256": "e45d5ed1df7cdb4dd66f77865f964853c0711206eb8cd7f3cf0d2f8894719f6f",
-  "sig": "/Aun1JfCig+Toh9o/7JHy07W/PxWpU7d+1Xo7comA0GxyZQ5WUiIEMaiGWWH+rW/2WmAHhSOeNlVfuPOZTN+DA==",
-  "notes": "Stuck/idle task browser now auto-closes after 5 min of nothing happening, so its slot frees and the next account opens (reported to GitHub). Run Script now unticks every account when its script ends (skipped, Page task, Break-only too)."
+  "version": "1.1.301",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.301/update_v1.1.301.zip",
+  "sha256": "0a37207f62b9f9f30d26a9e8e410b940ac6509aeddecbf358802be542a1bc6cd",
+  "sig": "F/nwgHeSIepzkT2kYMBw/Nfvz25EPH73c4c4QmrSD+q+DStu7acRa0aB+LIs6JoCQ79kZLnQi089EuKGmsGVAg==",
+  "notes": "UI freeze and RAM fixes (account list, Account Info, memory sweep), hung tab no longer costs 90 s per call, Arkose login watch, Login With Browser follows Hide Browser, many login/2FA/checkpoint/After Check/Passkey/Warm Up screen fixes from GitHub."
 }
