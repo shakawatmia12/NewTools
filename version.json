@@ -1,7 +1,7 @@
 {
-  "version": "1.1.297",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.297/update_v1.1.297.zip",
-  "sha256": "d9a1189a735ac50e71eae4653926b640145b7af16b7378f4af38690ae536abd2",
-  "sig": "zgM1OUHEVXGJWZs8gaZaBZHeUwZeCHcOucbsFxXz1TA8Zm73trLQWpTLSrnF6cns9ULVP65Bn0+98qPeWlN9BQ==",
-  "notes": "1.1.297: login windows no longer sit idle - 2FA app-code screen in any language gets the code typed; other-language 'approve on another device' screen goes Try another way -> Authentication app; Open Browser windows that end on a known wall close at once and are reported to GitHub"
+  "version": "1.1.298",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.298/update_v1.1.298.zip",
+  "sha256": "1a4142b3cb355ded711124db33de14e758427119a6487201ef9601f074c8c19f",
+  "sig": "bEkzsq3wOBNgDR9TQyYjWJFX864HS5hXChQVR3jPNzg/d95ioasRKluAoxVDarwzmv7q1Yuc4ekTMRD9cfQGDA==",
+  "notes": "Login fixes: 2FA follow, password dialog, saved-profile Continue, Arkose naming, cookie wall, restore No remembered, passkey false pass, '/' in page names; Warm Up profile photo, friend mates, geo"
 }
