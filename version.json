@@ -1,7 +1,7 @@
 {
-  "version": "1.1.303",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.303/update_v1.1.303.zip",
-  "sha256": "9e790adf919b539e140daa3f79b45f65b4a64e5be45ba0c61fbda9ec7f732057",
-  "sig": "xqn8nk44QRevxFscH0jhN3Caox7xzijQqAr6Grra2dhDSReMHlnBZeO79h0SAIX1HTU2YzTcEkAcN0rgyGW7Bg==",
-  "notes": "PC CPU/RAM thread suggestion in Browser Setting, smaller hidden windows (less CPU), login always retries, GitHub bug fixes"
+  "version": "1.1.304",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.304/update_v1.1.304.zip",
+  "sha256": "a7d0a5db57c2e7464a5554e64bebe9001cbb92ff1a654895dc2035d3cb913fd0",
+  "sig": "GCYRCil4hewC8o+A7ucOptsTFYqH0DOYQN5gKpGFoIgnhaK25ziCijR9rcQlltOv8llwaila46ZCjcnmGwSfBQ==",
+  "notes": "Passkey: no Windows Security box on hidden/normal tabs; Browser Setting suggestion measured live (open windows + CPU now); add-contact datr fix; stale 2FA page check; bug report fixes"
 }
