@@ -1,7 +1,7 @@
 {
-  "version": "1.1.306",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.306/update_v1.1.306.zip",
-  "sha256": "29afa11b21c9b090daab350ce4691b6deb84c5c4f271fac9ff9e6e8ffcfb14c1",
-  "sig": "vj6u4xuZiU1l5wJNxAemrT4ubpedLp6CGGbdgnMPC5cUwIjtaZLC0d/kaOcTQePihKMZioQWbYtCDdmdjheSCA==",
-  "notes": "emu2 browser: Chrome bar normal size like GPM, page fitted to the window"
+  "version": "1.1.307",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.307/update_v1.1.307.zip",
+  "sha256": "e35d480f275ad051426214c86569cd740c3eb4751e9f5494dde20af4d8ff05e9",
+  "sig": "OLI6+W4XFwoDQrEwqt5lyaKwYwhNjzaJ9dAC1V0eRBaWx+hqBlZaGTudhNQDwG5wLbFnAvINd72NEnflXWUrCQ==",
+  "notes": "Move Live BM (new task), BM Get Invite Link fixes, GitHub reports"
 }
