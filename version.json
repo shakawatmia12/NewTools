@@ -1,7 +1,7 @@
 {
-  "version": "1.1.304",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.304/update_v1.1.304.zip",
-  "sha256": "a7d0a5db57c2e7464a5554e64bebe9001cbb92ff1a654895dc2035d3cb913fd0",
-  "sig": "GCYRCil4hewC8o+A7ucOptsTFYqH0DOYQN5gKpGFoIgnhaK25ziCijR9rcQlltOv8llwaila46ZCjcnmGwSfBQ==",
-  "notes": "Passkey: no Windows Security box on hidden/normal tabs; Browser Setting suggestion measured live (open windows + CPU now); add-contact datr fix; stale 2FA page check; bug report fixes"
+  "version": "1.1.305",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.305/update_v1.1.305.zip",
+  "sha256": "9809b683c3685d0f01170ec8411511b829077ac30897a702acb7c9daa2411e2c",
+  "sig": "BWIdIO6LIcj7xlRnojLyl37FMFeMxxXH0jYl2ku+ClTKKRicMb2AJfhJBrD1YVy4pWNeyUAZj9mIxmS0S3CbDw==",
+  "notes": "Hotmail recovery mail shown on the account; Mail Info folders; Like no longer opens Stories in small windows; bug report fixes"
 }
