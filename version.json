@@ -1,7 +1,7 @@
 {
-  "version": "1.1.302",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.302/update_v1.1.302.zip",
-  "sha256": "cfa058b10064e1bd5eec3e638d998f5395b0b1a5d0ab3d5af17f03b6daab2f7c",
-  "sig": "6u6VhZYsd9jeMKCJVSomUfiZRqgC4Fpx2MlprW+ujorPeVkMj5BZtWfV+l9YV/VtwaAPCR0lEItf+5HbiH4HCA==",
-  "notes": "1.1.302: Hide Browser fixed for all tasks in Web/M mode on EMU2 and GPM (full window, scroll, Run Script, Stop); web tab hang stops at once; UI load read off the UI thread; 70+ GitHub bug fixes"
+  "version": "1.1.303",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.303/update_v1.1.303.zip",
+  "sha256": "9e790adf919b539e140daa3f79b45f65b4a64e5be45ba0c61fbda9ec7f732057",
+  "sig": "xqn8nk44QRevxFscH0jhN3Caox7xzijQqAr6Grra2dhDSReMHlnBZeO79h0SAIX1HTU2YzTcEkAcN0rgyGW7Bg==",
+  "notes": "PC CPU/RAM thread suggestion in Browser Setting, smaller hidden windows (less CPU), login always retries, GitHub bug fixes"
 }
