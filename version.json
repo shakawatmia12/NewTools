@@ -1,7 +1,7 @@
 {
-  "version": "1.1.305",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.305/update_v1.1.305.zip",
-  "sha256": "9809b683c3685d0f01170ec8411511b829077ac30897a702acb7c9daa2411e2c",
-  "sig": "BWIdIO6LIcj7xlRnojLyl37FMFeMxxXH0jYl2ku+ClTKKRicMb2AJfhJBrD1YVy4pWNeyUAZj9mIxmS0S3CbDw==",
-  "notes": "Hotmail recovery mail shown on the account; Mail Info folders; Like no longer opens Stories in small windows; bug report fixes"
+  "version": "1.1.306",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.306/update_v1.1.306.zip",
+  "sha256": "29afa11b21c9b090daab350ce4691b6deb84c5c4f271fac9ff9e6e8ffcfb14c1",
+  "sig": "vj6u4xuZiU1l5wJNxAemrT4ubpedLp6CGGbdgnMPC5cUwIjtaZLC0d/kaOcTQePihKMZioQWbYtCDdmdjheSCA==",
+  "notes": "emu2 browser: Chrome bar normal size like GPM, page fitted to the window"
 }
