@@ -1,7 +1,7 @@
 {
-  "version": "1.1.311",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.311/update_v1.1.311.zip",
-  "sha256": "4bbc963d54a4fbe2690a0c4dfbdab29a20c266d6f6e1b4b1fe87a2f59d9b56bf",
-  "sig": "lbejzMtW4O167DzgrGaOdFWlIbY6+ZPSCvTkA9UbJv9VxNHGZjOdAQZ/Tk8dNi/wX7vO6nUqCIgoswwSLdaIDQ==",
-  "notes": "1.1.311: e-mail code 'doesn't work' -> Get a new code (no false accepted); Move Page Admin leave re-switches into page; 282/956 told apart by URL; disabled page = vhh; account wall stops Move Page Admin; page-task window-closed reports"
+  "version": "1.1.312",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.312/update_v1.1.312.zip",
+  "sha256": "bc673538d6a78dab312b29cde90594dd2786dd32351649866a3dc946e62da74c",
+  "sig": "/+eq0eX2KytEoEfSU8Qwx1vtDDTdjYwj26PPZ1lqE9GYujtDfVJT7z0ErU6/g9+ROsaaMA712GVlFMAQ0f75CQ==",
+  "notes": "Move Page Admin accept fix, add-friend toast/can't-send fix, blank page network check, UI freeze fix"
 }
