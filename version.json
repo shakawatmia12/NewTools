@@ -1,7 +1,7 @@
 {
-  "version": "1.1.309",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.309/update_v1.1.309.zip",
-  "sha256": "7dc330fdb36a79201937276ad6b35806fdf045e38ea93c58553b9644728b1842",
-  "sig": "iD7+hCctIlZIp9fXrF8qL51N6C53M1tF7ccpyfAn/F143sBS9Dp5cUQjQn5pPvfyz1mUvNEFuIsNn/nSoSeVBg==",
-  "notes": "282 Check opens suspended accounts, m login popup OK, male face supply, story ad check, GPM sweep"
+  "version": "1.1.310",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.310/update_v1.1.310.zip",
+  "sha256": "ab0dfb159b3f42a83f88eaf9cd1f5b50ec96fd6901bb58992fcb07b8cd76502f",
+  "sig": "ETaQFjPazcsKZlj/FfcmAUedUTzxevQgGkzlGqoKnCiPFx0CPfiMvWd1yKCKl8KHEd6rDeJLeiFqb5cRc8afAg==",
+  "notes": "Proxy relay keeps serving after a busy-PC moment (some account windows lost internet); Page remove_self waits for the Options menu"
 }
