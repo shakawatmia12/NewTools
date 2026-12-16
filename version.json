@@ -1,7 +1,7 @@
 {
-  "version": "1.1.312",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.312/update_v1.1.312.zip",
-  "sha256": "bc673538d6a78dab312b29cde90594dd2786dd32351649866a3dc946e62da74c",
-  "sig": "/+eq0eX2KytEoEfSU8Qwx1vtDDTdjYwj26PPZ1lqE9GYujtDfVJT7z0ErU6/g9+ROsaaMA712GVlFMAQ0f75CQ==",
-  "notes": "Move Page Admin accept fix, add-friend toast/can't-send fix, blank page network check, UI freeze fix"
+  "version": "1.1.313",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.313/update_v1.1.313.zip",
+  "sha256": "e5e7423080b107986e098f6b5df0aff2fc635c437d1283d7cd8352ccaadf4b51",
+  "sig": "hcpc9w/njl7RVBUJ5C3hJigOoihrsbCCqZRdm4cngaTs1lpC0bm5mLOwGgp+QZTK0k8QZMsdHuhbqD5WQcyNDA==",
+  "notes": "Move Live BM: BMs read live on screen (LIVE BM only, ad-account state ignored), other admins/invites removed from creator before leave; BM Get Invite Link reads BMs on screen; false wrong-link report fix"
 }
