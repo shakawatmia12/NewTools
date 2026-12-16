@@ -1,7 +1,7 @@
 {
-  "version": "1.1.313",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.313/update_v1.1.313.zip",
-  "sha256": "e5e7423080b107986e098f6b5df0aff2fc635c437d1283d7cd8352ccaadf4b51",
-  "sig": "hcpc9w/njl7RVBUJ5C3hJigOoihrsbCCqZRdm4cngaTs1lpC0bm5mLOwGgp+QZTK0k8QZMsdHuhbqD5WQcyNDA==",
-  "notes": "Move Live BM: BMs read live on screen (LIVE BM only, ad-account state ignored), other admins/invites removed from creator before leave; BM Get Invite Link reads BMs on screen; false wrong-link report fix"
+  "version": "1.1.314",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.314/update_v1.1.314.zip",
+  "sha256": "893c9bfdc9ec6ed704e38daf36e1efdef26ba085aa1fb10d9b22ba17a4c31152",
+  "sig": "n9PiQjOqXAi5LmcL0oY3S2TKTTaSLRaM7go6/54HdnybUzNsA6m4vDTv5OeoEmBjTZ1agUrOFwbYjZJtMF3zCw==",
+  "notes": "Move Live BM: after leave the BM goes out of the creator's BM column and into each accepted admin's BM column (Account Info + Excel)"
 }
