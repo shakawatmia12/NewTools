@@ -1,7 +1,7 @@
 {
-  "version": "1.1.307",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.307/update_v1.1.307.zip",
-  "sha256": "e35d480f275ad051426214c86569cd740c3eb4751e9f5494dde20af4d8ff05e9",
-  "sig": "OLI6+W4XFwoDQrEwqt5lyaKwYwhNjzaJ9dAC1V0eRBaWx+hqBlZaGTudhNQDwG5wLbFnAvINd72NEnflXWUrCQ==",
-  "notes": "Move Live BM (new task), BM Get Invite Link fixes, GitHub reports"
+  "version": "1.1.308",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.308/update_v1.1.308.zip",
+  "sha256": "7259c853eb0ebc51d95bdfc397e2463389bcc7b47cf75fb8aa91b3e25faf6877",
+  "sig": "B1VPmJpnUcKaXtwf16xyuVhvt1ZyQO3Yg1PAp6IWQ0szE29qLsudkQQddgGjvhYDZMToJEIfdAijV8tkAMYjAQ==",
+  "notes": "GitHub fixes: saved-profile relogin, new face source, 2FA stale page, hacked-protection notice, Name form, Hotmail window"
 }
