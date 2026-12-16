@@ -1,7 +1,7 @@
 {
-  "version": "1.1.308",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.308/update_v1.1.308.zip",
-  "sha256": "7259c853eb0ebc51d95bdfc397e2463389bcc7b47cf75fb8aa91b3e25faf6877",
-  "sig": "B1VPmJpnUcKaXtwf16xyuVhvt1ZyQO3Yg1PAp6IWQ0szE29qLsudkQQddgGjvhYDZMToJEIfdAijV8tkAMYjAQ==",
-  "notes": "GitHub fixes: saved-profile relogin, new face source, 2FA stale page, hacked-protection notice, Name form, Hotmail window"
+  "version": "1.1.309",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.309/update_v1.1.309.zip",
+  "sha256": "7dc330fdb36a79201937276ad6b35806fdf045e38ea93c58553b9644728b1842",
+  "sig": "iD7+hCctIlZIp9fXrF8qL51N6C53M1tF7ccpyfAn/F143sBS9Dp5cUQjQn5pPvfyz1mUvNEFuIsNn/nSoSeVBg==",
+  "notes": "282 Check opens suspended accounts, m login popup OK, male face supply, story ad check, GPM sweep"
 }
