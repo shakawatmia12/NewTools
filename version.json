@@ -1,7 +1,7 @@
 {
-  "version": "1.1.316",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.316/update_v1.1.316.zip",
-  "sha256": "aa635440856925e5e80da5c6630ebd51a0ae00b1db7a12c25dcc96e1bcb4d9f2",
-  "sig": "5QU2QH1syJe4K1UFl7ZX40nWY2YD+YMR8OeVPa4XOQo5ozeph5Oc5+B3SMU8kOa3XLqu/uzVpPfaF+6HHGSxDQ==",
-  "notes": "Move Live BM: presses Business Suite 'Verify account' and enters the mail code; full access when the BM shows several Manage switches"
+  "version": "1.1.317",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.317/update_v1.1.317.zip",
+  "sha256": "efd915cbc0a2eb64ce1be0b79f68aa738d98999e36e7a01b90b15839eadb1584",
+  "sig": "QGZp+VCnkd2uQB+4EUHEwmGd1P3+wM57wBWOzb+9MdiDQlq0KWLCOrhGUNEjKgzbfZwIK9Weon0Hvvn+FNN5CQ==",
+  "notes": "1.1.317: BM verify - jodi code phone/WhatsApp e jai ba mail app porte na pare, popup soriye BM email account er nijer mail/282mail e change kore abar verify kore; ek code ekbar-i bosay, phone code box e kokhono type kore na. HandyFreeTools extension: BM e onek Page ekbare add (Add my Pages to this BM / Add Pages to a BM), BM theke Page remove. Page admin/Page Info fixes, idle watch busy Page window bondho kore na, AddFriend/NameCapture fixes."
 }
