@@ -1,7 +1,7 @@
 {
-  "version": "1.1.315",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.315/update_v1.1.315.zip",
-  "sha256": "2112bc517140e77e355e79f4b3cb209ece52c185f5b7abc8005bfacfa85366a8",
-  "sig": "n7py1jwdX1zXzhaPu9dqVB8fOsWMq6v2VblWDr3EWcGMDLnZbVdxU//3Er2ONzkRSM9moT9ojVsz8gZjmDEVBQ==",
-  "notes": "RAM: Playwright finished network/console objects released on long-lived windows; story upload detects editor; profile photo picks newest upload; Add Friend skips PYMK above tabs + can't-send box; try-another-device lock recognised; feed stops on security page"
+  "version": "1.1.316",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.316/update_v1.1.316.zip",
+  "sha256": "aa635440856925e5e80da5c6630ebd51a0ae00b1db7a12c25dcc96e1bcb4d9f2",
+  "sig": "5QU2QH1syJe4K1UFl7ZX40nWY2YD+YMR8OeVPa4XOQo5ozeph5Oc5+B3SMU8kOa3XLqu/uzVpPfaF+6HHGSxDQ==",
+  "notes": "Move Live BM: presses Business Suite 'Verify account' and enters the mail code; full access when the BM shows several Manage switches"
 }
