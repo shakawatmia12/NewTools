@@ -1,7 +1,7 @@
 {
-  "version": "1.1.318",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.318/update_v1.1.318.zip",
-  "sha256": "aea4a163c7fe73aa4f3bda3318d79b492c0abc1c84314e550e62872facfff7a7",
-  "sig": "MKF5K34MVRoq3+xZKQgwhSR6crsnzhYSuTH5UCtx582KLfmvjbxqIa2Zu4ZvyfuWJy9rCEh2h2+AF9bvtviQDg==",
-  "notes": "Extension: Add my Pages to BM / Remove Pages from BM fixed and live-tested; Facebook code check during Page add is passed automatically (email code read by app or 2FA key, phone codes never typed); BM list shows live/dead ad accounts per BM."
+  "version": "1.1.319",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.319/update_v1.1.319.zip",
+  "sha256": "d33eb03c85fe065f94c1a59de007e14c7889fed1b57aa44217bc73377ea73896",
+  "sig": "B1szyVpw1Yf2J903XnnxyaqfFv0vj4Xn7URTTeC/eJBcaVznu2jTquwyrs3WdSEekARFUHb5eCFwZO2pOnb5Ag==",
+  "notes": "282: app no longer skips just because its own note says an appeal was sent - it checks the account screen; 'We disabled your account / cannot request another review' screen now stops at once (no time wasted); 282 captcha checkbox re-ticks by keyboard then plain mouse if the first click misses; Create Page category chip no longer turned off by a 2nd press; Move Live BM sends only its own lines to GitHub; Move Page Admin invite/remove retries (mock-tested only, not live on Facebook yet)"
 }
