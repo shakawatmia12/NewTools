@@ -1,7 +1,7 @@
 {
-  "version": "1.1.319",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.319/update_v1.1.319.zip",
-  "sha256": "d33eb03c85fe065f94c1a59de007e14c7889fed1b57aa44217bc73377ea73896",
-  "sig": "B1szyVpw1Yf2J903XnnxyaqfFv0vj4Xn7URTTeC/eJBcaVznu2jTquwyrs3WdSEekARFUHb5eCFwZO2pOnb5Ag==",
-  "notes": "282: app no longer skips just because its own note says an appeal was sent - it checks the account screen; 'We disabled your account / cannot request another review' screen now stops at once (no time wasted); 282 captcha checkbox re-ticks by keyboard then plain mouse if the first click misses; Create Page category chip no longer turned off by a 2nd press; Move Live BM sends only its own lines to GitHub; Move Page Admin invite/remove retries (mock-tested only, not live on Facebook yet)"
+  "version": "1.1.320",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.320/update_v1.1.320.zip",
+  "sha256": "ec0c71fd2997f6c6b571a178c2a82dfe25ec2f6dda088ff9e6a71fccdb3ae784",
+  "sig": "XJGoioiViHqeFZCGMdBQbhtTVSAjbunwqUbNq6FAmAJMyUGzeAH4wQIzakRfL6PJ4xS3Y+3/2pbnRgrA+gfMCw==",
+  "notes": "Move Page Admin: when Facebook shows the personal settings, switches into the Page by the profile menu; cancels pending invites; finds admin rows behind See more; accepts the invite as the person; already-friend is not an error; reopens a lost window once. A window launch waits for another task's window of the same account instead of killing it; relogin stops on a closed window. Mail Info: Old Password / Old Recovery Mail columns. Newsfeed (web): Like pressed again when the first press didn't take."
 }
