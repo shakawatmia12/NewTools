@@ -1,7 +1,7 @@
 {
-  "version": "1.1.320",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.320/update_v1.1.320.zip",
-  "sha256": "ec0c71fd2997f6c6b571a178c2a82dfe25ec2f6dda088ff9e6a71fccdb3ae784",
-  "sig": "XJGoioiViHqeFZCGMdBQbhtTVSAjbunwqUbNq6FAmAJMyUGzeAH4wQIzakRfL6PJ4xS3Y+3/2pbnRgrA+gfMCw==",
-  "notes": "Move Page Admin: when Facebook shows the personal settings, switches into the Page by the profile menu; cancels pending invites; finds admin rows behind See more; accepts the invite as the person; already-friend is not an error; reopens a lost window once. A window launch waits for another task's window of the same account instead of killing it; relogin stops on a closed window. Mail Info: Old Password / Old Recovery Mail columns. Newsfeed (web): Like pressed again when the first press didn't take."
+  "version": "1.1.321",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.321/update_v1.1.321.zip",
+  "sha256": "f6e5f34577e69786f4a2e9abca15f679d308cad04e93b4e71e50ae1c30f8afd6",
+  "sig": "hAfa9dLoUhIzPI2WTCcxY84GYA7NvbcsQK7REU2K6XWRF8YpSZsNLgjtGor1tLQPyEJKJGzGFIfDSMNDCo+XCA==",
+  "notes": "Browser windows open neatly side by side again at any screen scale and never grow over each other; 956 unlock picks the right Continue and reads the code from the right mailbox; RAM leak from page waits fixed; Share retries once and skips posts with sharing off; Add friends of friends: choose how many friends' profiles to open, Random or Custom."
 }
