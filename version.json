@@ -1,7 +1,7 @@
 {
-  "version": "1.1.322",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.322/update_v1.1.322.zip",
-  "sha256": "8994953cb3b9f23764849ef3aa893adf5d519a8ef4838a45e20f762642c6daf7",
-  "sig": "2JXoYKmttULHrgMUiWub6ixK8A8nHVzPXnrWw0kgTybQxARGGoLwHI3zOSpTBXwM3rBXoeAJhvY9NKP9bKMyBA==",
-  "notes": "1.1.322: newsfeed like/comment/share fixed (1.1.321 error)"
+  "version": "1.1.323",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.323/update_v1.1.323.zip",
+  "sha256": "df22e24dee0bcca2867f3afc74eac2b8e1da3ff8bfd181c070ac479c3a74168e",
+  "sig": "cxqqEUpO+AlZhxowtsFr1HfMPNTGhS7TFjXQe3PRWVUQuCyN8efG9W9oV9eMmdQ0KFAEgTPriBQuaQECW3UtBg==",
+  "notes": "1.1.323: disabled account closes at once (no time wasted); Mail Info right-click Copy; ConfirmFriend covered button; unlock FB error page; 956 video selfie named; friend limit box stops"
 }
