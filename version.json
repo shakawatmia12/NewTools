@@ -1,7 +1,7 @@
 {
-  "version": "1.1.326",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.326/update_v1.1.326.zip",
-  "sha256": "280a40f3771f16885ea61be6dc662e807c71ad5610637e54a07fcbb6b7326b7c",
-  "sig": "9mrMpsoxB2iCwmUiXtWagsqc578O44EdlVIfNtyTWqSgeP3CDHVCnqaDaIm8pccUYGCIoUDydLhIkNmiNx+KAA==",
-  "notes": "Every Function/Check task unticks accounts when done (956 Check, Passkey, Add Mail...); Page Create profile+cover pictures found for every category; 282 captcha box redraw no longer gives up"
+  "version": "1.1.327",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.327/update_v1.1.327.zip",
+  "sha256": "3de57b0b30894d7acf29b36ba395705be88014234270d2feb976ca245d4844eb",
+  "sig": "ncIjoME48TM/WCrHdDmKOJiQnIrTxCr3rW7tDRXXEt7zW++ffJoDGtNC27SeV2sq0QVK/AqxwN3KBR/YdrrbBQ==",
+  "notes": "Move to Folder list opens again and is bigger; Move Page Admin leave step closes leftover dialog, page column updated when the page really left"
 }
