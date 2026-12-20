@@ -1,7 +1,7 @@
 {
-  "version": "1.1.325",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.325/update_v1.1.325.zip",
-  "sha256": "7315404cbefd486ac79c8542523486be3a89b1245916a0b3397766c381f5548f",
-  "sig": "OVS63bQbHLGl3TdoYBCsvkOHuXIqZ5Gh1QQZmi6v77Bmg8wtrJtagmspUkv5MpETlYihjHvnntHMu/KNsVmpBA==",
-  "notes": "Stuck passkey login windows fixed; dead Arkose box no longer loops; 2FA stale page fix; bigger folder list; disk-full warning; more languages"
+  "version": "1.1.326",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.326/update_v1.1.326.zip",
+  "sha256": "280a40f3771f16885ea61be6dc662e807c71ad5610637e54a07fcbb6b7326b7c",
+  "sig": "9mrMpsoxB2iCwmUiXtWagsqc578O44EdlVIfNtyTWqSgeP3CDHVCnqaDaIm8pccUYGCIoUDydLhIkNmiNx+KAA==",
+  "notes": "Every Function/Check task unticks accounts when done (956 Check, Passkey, Add Mail...); Page Create profile+cover pictures found for every category; 282 captcha box redraw no longer gives up"
 }
