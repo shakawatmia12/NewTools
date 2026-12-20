@@ -1,7 +1,7 @@
 {
-  "version": "1.1.324",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.324/update_v1.1.324.zip",
-  "sha256": "c357a3948136d85774b299c6897f7e7cede7feedc50746435032650a652951d5",
-  "sig": "9pWfbgRDOVkSgyD9YVQMTy5wkzKqc8NuG9C+VQlpDpb4z29yEh3pV3AHRI90Q6t38gJ0iEssSD2IjDATUtxjAQ==",
-  "notes": "1.1.324: Warm Up start gives fixed 282/956/login accounts a fresh look (old wall, misses, relogin count cleared); live accounts no longer slowed as 956; Script Export/Import; Hotmail openBrowser asyncio fix; 282 photo save fix; Mail Info rename fix"
+  "version": "1.1.325",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.325/update_v1.1.325.zip",
+  "sha256": "7315404cbefd486ac79c8542523486be3a89b1245916a0b3397766c381f5548f",
+  "sig": "OVS63bQbHLGl3TdoYBCsvkOHuXIqZ5Gh1QQZmi6v77Bmg8wtrJtagmspUkv5MpETlYihjHvnntHMu/KNsVmpBA==",
+  "notes": "Stuck passkey login windows fixed; dead Arkose box no longer loops; 2FA stale page fix; bigger folder list; disk-full warning; more languages"
 }
