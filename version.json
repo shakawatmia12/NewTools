@@ -1,7 +1,7 @@
 {
-  "version": "1.1.328",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.328/update_v1.1.328.zip",
-  "sha256": "feda5917c388a61e3315f99fff47e47b0388b1c59cf576a61f668484ed270d94",
-  "sig": "eD47uqhSaiottK5iUHdE0n3uDn/3WgkVAGAhzmu1FAEq5mKdZguTRHQKiXdzsP7Gv64QDhUWZ1p1wtfGMV8PAQ==",
-  "notes": "Page Create: profile/cover picture added again on the Page if missing; Move Page Admin: Page column updates for accepting admins; hover card popup closed"
+  "version": "1.1.329",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.329/update_v1.1.329.zip",
+  "sha256": "66b79e65b8b72361c89003572a87c9c4bf85f1363063b08557a0cd73cd2b5b0c",
+  "sig": "BvXEc4iwfzacEOyXbdEW2JEJ37Qkz+xpXfMDm7DUeq+EmyOjcjVIyVhh4OZVpSjbSZlNu6wydsjEgIbWfbJmAA==",
+  "notes": "Warm Up: only the accounts in this Warm Up trade friend requests with each other; own accounts left out get no request and their requests are not confirmed"
 }
