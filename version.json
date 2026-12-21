@@ -1,7 +1,7 @@
 {
-  "version": "1.1.327",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.327/update_v1.1.327.zip",
-  "sha256": "3de57b0b30894d7acf29b36ba395705be88014234270d2feb976ca245d4844eb",
-  "sig": "ncIjoME48TM/WCrHdDmKOJiQnIrTxCr3rW7tDRXXEt7zW++ffJoDGtNC27SeV2sq0QVK/AqxwN3KBR/YdrrbBQ==",
-  "notes": "Move to Folder list opens again and is bigger; Move Page Admin leave step closes leftover dialog, page column updated when the page really left"
+  "version": "1.1.328",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.328/update_v1.1.328.zip",
+  "sha256": "feda5917c388a61e3315f99fff47e47b0388b1c59cf576a61f668484ed270d94",
+  "sig": "eD47uqhSaiottK5iUHdE0n3uDn/3WgkVAGAhzmu1FAEq5mKdZguTRHQKiXdzsP7Gv64QDhUWZ1p1wtfGMV8PAQ==",
+  "notes": "Page Create: profile/cover picture added again on the Page if missing; Move Page Admin: Page column updates for accepting admins; hover card popup closed"
 }
