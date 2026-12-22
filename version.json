@@ -1,7 +1,7 @@
 {
-  "version": "1.1.329",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.329/update_v1.1.329.zip",
-  "sha256": "66b79e65b8b72361c89003572a87c9c4bf85f1363063b08557a0cd73cd2b5b0c",
-  "sig": "BvXEc4iwfzacEOyXbdEW2JEJ37Qkz+xpXfMDm7DUeq+EmyOjcjVIyVhh4OZVpSjbSZlNu6wydsjEgIbWfbJmAA==",
-  "notes": "Warm Up: only the accounts in this Warm Up trade friend requests with each other; own accounts left out get no request and their requests are not confirmed"
+  "version": "1.1.330",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.330/update_v1.1.330.zip",
+  "sha256": "f1c465b76bdb1c1767a4954a7d3585f4c380c5893d400c229541671a6470577c",
+  "sig": "NdZrQyl3ljCcZfoAe5NesUne/eNv/C+ZDpPxbyXjT+hTGaHQzO3u266DlejaNTJzpTLGJ6/2mEa1LxjST0peAA==",
+  "notes": "1.1.330: Add Mail Hotmail folder pick + paste mails + Fresh only; Mail Info Used UID column + Used/Fresh filter; Facebook 'Not Found' page heals to home + reports; BM own ad accounts LIVE/DIE/Other; passkey save, bracketed cookie, UI freeze fixes"
 }
