@@ -1,7 +1,7 @@
 {
-  "version": "1.1.331",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.331/update_v1.1.331.zip",
-  "sha256": "54d2c43d5cd19a207e69eadbbb0730efaaba684e4b719b5aa152e49111c45d93",
-  "sig": "OuIEm6VR87QiaFbtH5hJE+Mnk6+FkyeZVj6tIo/rNMAsYCEs9CbzPkQS7QhygHdaux37XY0+Kmbn9xfJVrJpBw==",
-  "notes": "1.1.331: code / 2FA / checkpoint screens no longer get the saved UID (it was landing in the Code box)"
+  "version": "1.1.332",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.332/update_v1.1.332.zip",
+  "sha256": "bf7e685137a363afa0729c83f841f390a9340a783ec2a4621dd50e4ff9006176",
+  "sig": "TdMZTaRMGLkxabcgfWo90ECHBYKExXcCnmzKuN4Gan04nD4MnagbeHk/259bNVMILyPOIKp0P+JKdBjYlXQKAg==",
+  "notes": "Add Mail: ticks the account box under 'Choose accounts for this email' so Next works; No-account-ticked hint is info only"
 }
