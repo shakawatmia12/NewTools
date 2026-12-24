@@ -1,7 +1,7 @@
 {
-  "version": "1.1.332",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.332/update_v1.1.332.zip",
-  "sha256": "bf7e685137a363afa0729c83f841f390a9340a783ec2a4621dd50e4ff9006176",
-  "sig": "TdMZTaRMGLkxabcgfWo90ECHBYKExXcCnmzKuN4Gan04nD4MnagbeHk/259bNVMILyPOIKp0P+JKdBjYlXQKAg==",
-  "notes": "Add Mail: ticks the account box under 'Choose accounts for this email' so Next works; No-account-ticked hint is info only"
+  "version": "1.1.333",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.333/update_v1.1.333.zip",
+  "sha256": "73135eaed36f162b0d3ef9d2705beb147afeef58306d53c1f54d8554a0c87fcd",
+  "sig": "Pm55e1cB7sUj2uImIAKsPdc7jgczEwmVBdBa7gFB2c48Ama3aW20Y4A5nXUoZ6sR5usG18OrxLcOk/7IpxbsAw==",
+  "notes": "Collect Info: exact friend count on hidden lists (else follower count), outside reader first; 282 ID-refused screen stops; share-restricted composer closed"
 }
