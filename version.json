@@ -1,7 +1,7 @@
 {
-  "version": "1.1.334",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.334/update_v1.1.334.zip",
-  "sha256": "9178528a4450a9dd31a15d6a44076123f99b0e37a11d7b1e8cd3dcaf8334c8cb",
-  "sig": "rcby4dC0mnqb47zAWIqkzbXiZlQYcQf/jpBxUVcEkzFTka9UgQ2C8LP/yBqYQuI11AM/a8HGafaxxVSC//kSDw==",
-  "notes": "Login: e-mail code way picked in any language, passkey hang ended, captcha waits capped; Check Cookie names the exact checkpoint; unlock uses any readable mailbox; Move Page Admin finds Remove in the BM page menu"
+  "version": "1.1.335",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.335/update_v1.1.335.zip",
+  "sha256": "1b0acc31552922ba0630cbfd56abc439276646ebc43c7ad822dad8722e855d79",
+  "sig": "zNtEJO4w8TobTKcTjumWiMWJYsPSvm4oJWx/OerQ+kCYYiZG5ds/y71RzUWmckLceuH7HrthOcaRR87s/6hcCg==",
+  "notes": "2FA Turn ON: a separate key per account, key kept when the app closes, no key in the app = new authenticator added first then the old one removed; Create Passkey only checks an existing one; e-mail code goes to any mail the app can read; Add Friend / Accept Friend fixes"
 }
