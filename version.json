@@ -1,7 +1,7 @@
 {
-  "version": "1.1.333",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.333/update_v1.1.333.zip",
-  "sha256": "73135eaed36f162b0d3ef9d2705beb147afeef58306d53c1f54d8554a0c87fcd",
-  "sig": "Pm55e1cB7sUj2uImIAKsPdc7jgczEwmVBdBa7gFB2c48Ama3aW20Y4A5nXUoZ6sR5usG18OrxLcOk/7IpxbsAw==",
-  "notes": "Collect Info: exact friend count on hidden lists (else follower count), outside reader first; 282 ID-refused screen stops; share-restricted composer closed"
+  "version": "1.1.334",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.334/update_v1.1.334.zip",
+  "sha256": "9178528a4450a9dd31a15d6a44076123f99b0e37a11d7b1e8cd3dcaf8334c8cb",
+  "sig": "rcby4dC0mnqb47zAWIqkzbXiZlQYcQf/jpBxUVcEkzFTka9UgQ2C8LP/yBqYQuI11AM/a8HGafaxxVSC//kSDw==",
+  "notes": "Login: e-mail code way picked in any language, passkey hang ended, captcha waits capped; Check Cookie names the exact checkpoint; unlock uses any readable mailbox; Move Page Admin finds Remove in the BM page menu"
 }
