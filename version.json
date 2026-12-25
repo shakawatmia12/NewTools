@@ -1,7 +1,7 @@
 {
-  "version": "1.1.336",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.336/update_v1.1.336.zip",
-  "sha256": "717ad6a723f38e71c3950612530a2f3038bdb7cfed4c06c0c898127fa1bdd64e",
-  "sig": "rkOn89YzpCOMJ7orEXPnZVcrEPCzz1xAER/lZ6bbpaeOUVnvt0lr5PKfmf4vkxGWvlEZujE3jHhTIAGQdh+YDQ==",
-  "notes": "Account table: drag columns to reorder, Display > Reset. 2FA and passkey fixes, unlock new-password fix, photo viewer fix, fewer freezes."
+  "version": "1.1.337",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.337/update_v1.1.337.zip",
+  "sha256": "3dd69385f3b8833c158b56612fad99bbdfb0cbd22c18497744529dbdd9e8a045",
+  "sig": "Hor1tjFqUqmIVL3DXdz5gLHCsWlXUtH/4qftXXBSDNkHaq7nWC+PKO3Oq24k6WcbdksHwyULvDQrgy6nRjhmCQ==",
+  "notes": "Add Friend by UID: waits for Facebook's answer and checks the request was sent. Extension: no empty dead/live badge, search many IDs at once."
 }
