@@ -1,7 +1,7 @@
 {
-  "version": "1.1.338",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.338/update_v1.1.338.zip",
-  "sha256": "5761682c62123c2322b54a5d42afaf8cbc267dece849f251a3cee177858bb05a",
-  "sig": "m7i0aVLA1Bq1H31avz/B0zw2uZcZRSn8g9O8eQohs472APJn7oKcvQJosHOxUcBqC0nCrp5kVHcOSinasyc6Ag==",
-  "notes": "HFT extension: Get invite link asks only how many links per BM; the app invites by hand with 282mail.com and gives BMid|Link. Smart sort: live accounts first, BM3 together."
+  "version": "1.1.339",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.339/update_v1.1.339.zip",
+  "sha256": "98431819f9c8df63d2957010cad7397293c6a7f5b92d3ea9ec0938d4165a92d3",
+  "sig": "kpctgoAxTIvcsIeqiMMU96X4TtOIu5UTFo7LAMCPsEEpbmJ2yP49FLqazKfQnZ6khy3rlgratIltDGo7rjqiCQ==",
+  "notes": "HFT extension: Get invite link is now first in the BM tools menu, and long menus scroll."
 }
