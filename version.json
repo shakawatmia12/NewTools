@@ -1,7 +1,7 @@
 {
-  "version": "1.1.337",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.337/update_v1.1.337.zip",
-  "sha256": "3dd69385f3b8833c158b56612fad99bbdfb0cbd22c18497744529dbdd9e8a045",
-  "sig": "Hor1tjFqUqmIVL3DXdz5gLHCsWlXUtH/4qftXXBSDNkHaq7nWC+PKO3Oq24k6WcbdksHwyULvDQrgy6nRjhmCQ==",
-  "notes": "Add Friend by UID: waits for Facebook's answer and checks the request was sent. Extension: no empty dead/live badge, search many IDs at once."
+  "version": "1.1.338",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.338/update_v1.1.338.zip",
+  "sha256": "5761682c62123c2322b54a5d42afaf8cbc267dece849f251a3cee177858bb05a",
+  "sig": "m7i0aVLA1Bq1H31avz/B0zw2uZcZRSn8g9O8eQohs472APJn7oKcvQJosHOxUcBqC0nCrp5kVHcOSinasyc6Ag==",
+  "notes": "HFT extension: Get invite link asks only how many links per BM; the app invites by hand with 282mail.com and gives BMid|Link. Smart sort: live accounts first, BM3 together."
 }
