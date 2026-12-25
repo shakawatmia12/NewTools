@@ -1,7 +1,7 @@
 {
-  "version": "1.1.335",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.335/update_v1.1.335.zip",
-  "sha256": "1b0acc31552922ba0630cbfd56abc439276646ebc43c7ad822dad8722e855d79",
-  "sig": "zNtEJO4w8TobTKcTjumWiMWJYsPSvm4oJWx/OerQ+kCYYiZG5ds/y71RzUWmckLceuH7HrthOcaRR87s/6hcCg==",
-  "notes": "2FA Turn ON: a separate key per account, key kept when the app closes, no key in the app = new authenticator added first then the old one removed; Create Passkey only checks an existing one; e-mail code goes to any mail the app can read; Add Friend / Accept Friend fixes"
+  "version": "1.1.336",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.336/update_v1.1.336.zip",
+  "sha256": "717ad6a723f38e71c3950612530a2f3038bdb7cfed4c06c0c898127fa1bdd64e",
+  "sig": "rkOn89YzpCOMJ7orEXPnZVcrEPCzz1xAER/lZ6bbpaeOUVnvt0lr5PKfmf4vkxGWvlEZujE3jHhTIAGQdh+YDQ==",
+  "notes": "Account table: drag columns to reorder, Display > Reset. 2FA and passkey fixes, unlock new-password fix, photo viewer fix, fewer freezes."
 }
