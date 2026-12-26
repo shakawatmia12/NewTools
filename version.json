@@ -1,7 +1,7 @@
 {
-  "version": "1.1.339",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.339/update_v1.1.339.zip",
-  "sha256": "98431819f9c8df63d2957010cad7397293c6a7f5b92d3ea9ec0938d4165a92d3",
-  "sig": "kpctgoAxTIvcsIeqiMMU96X4TtOIu5UTFo7LAMCPsEEpbmJ2yP49FLqazKfQnZ6khy3rlgratIltDGo7rjqiCQ==",
-  "notes": "HFT extension: Get invite link is now first in the BM tools menu, and long menus scroll."
+  "version": "1.1.340",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.340/update_v1.1.340.zip",
+  "sha256": "ebe77d95bf587bb4291efdb1733506cc37817ae977dcd165bbdfce1d8f6a416d",
+  "sig": "aGQVnNAMkHwjyhzY5YNiiBK3FL7lAbYtlTaSvplnjVVew2ogzo7UhlW85j9BeGsTqwZvQiZ0Vphwb3MKXsrxAQ==",
+  "notes": "Newsfeed no longer leaves on video posts; Like, Add Friend, Share and 2FA method fixes; payment page guard; less memory after closing browsers; one GitHub issue per account/network state"
 }
