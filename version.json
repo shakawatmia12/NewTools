@@ -1,7 +1,7 @@
 {
-  "version": "1.1.340",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.340/update_v1.1.340.zip",
-  "sha256": "ebe77d95bf587bb4291efdb1733506cc37817ae977dcd165bbdfce1d8f6a416d",
-  "sig": "aGQVnNAMkHwjyhzY5YNiiBK3FL7lAbYtlTaSvplnjVVew2ogzo7UhlW85j9BeGsTqwZvQiZ0Vphwb3MKXsrxAQ==",
-  "notes": "Newsfeed no longer leaves on video posts; Like, Add Friend, Share and 2FA method fixes; payment page guard; less memory after closing browsers; one GitHub issue per account/network state"
+  "version": "1.1.341",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.341/update_v1.1.341.zip",
+  "sha256": "492746bc82674915cafbad5402aedac80cd466f0e1a4df1ace2b9e82eb0131b7",
+  "sig": "2YJJqHIgK0EvvYZsSfJc+RAX+PP5cpnvcMXd4toupAzJUOjHG3sCA6hrvulnLBlQ+uQQQtyl/bNSVtO3ePK5Cw==",
+  "notes": "Move Page Admin: an invite box that stayed blank now loads and is accepted, password box checked, BM mail verify fixed, many reported bugs fixed"
 }
