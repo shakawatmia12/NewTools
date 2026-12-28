@@ -1,7 +1,7 @@
 {
-  "version": "1.1.343",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.343/update_v1.1.343.zip",
-  "sha256": "127479354ba2c08858a00bb7eb650f582d8ef41f857848ccb08a7c3ac44e4f93",
-  "sig": "7tsRgneD+NHMfqhmUy75PCwlFSas0DJyI3GNcghKrJXqnGFjLLjcMW7fGeV+65fNslIx4I8/4ZqIKZx0Vnq+Ag==",
-  "notes": "GitHub bug fixes, All Email column sort"
+  "version": "1.1.344",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.344/update_v1.1.344.zip",
+  "sha256": "a56d4f1a0fe47818af7c7e5bddc8e3b05aacaabdc7839a3663dc6dc292ed0dac",
+  "sig": "Iaod1L8F0HQb4m7dHDSsVAzthJvQzNv6+m+GC8nvXQy867zBsPcGe7Jj30YTcam8GlllEbSKRLtP1a6LtJnmDg==",
+  "notes": "inboxes.com / getnada mail added, Hotmail recovery code, GitHub bug fixes"
 }
