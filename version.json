@@ -1,7 +1,7 @@
 {
-  "version": "1.1.346",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.346/update_v1.1.346.zip",
-  "sha256": "0ae20334c73e996bcd31576a4aa7e4f372a019428ffc3edc70ce8605e99e03c4",
-  "sig": "sL/dj0RHkQNBtRXyrJ2B/QzAYSgrqeuU1MLbUgYDBLCqcNUqTpWNruYfFRhApc9GlJn5JKIcPQel5UB7LohBBA==",
-  "notes": "Mail codes come faster, login / 956 / 2FA / Add Friend fixes, Check Info opens only selected IDs, bug fixes"
+  "version": "1.1.347",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.347/update_v1.1.347.zip",
+  "sha256": "0ec2c44164650b4c85697656fed5f3034aeabfdb3cc26f4c2154da13e488f2b1",
+  "sig": "m9V3OKIPYnqsxA4h1TNHry7Tk0T3Rp3gKekmTNtCgcsybjT2iCqzY5gQiMlh0rESv5Ak+JrC5x/4DMC9MM5oBA==",
+  "notes": "Folder create fix, mail.td and Primary fixes, login / 2FA / passkey fixes, bug fixes"
 }
