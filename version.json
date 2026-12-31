@@ -1,7 +1,7 @@
 {
-  "version": "1.1.347",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.347/update_v1.1.347.zip",
-  "sha256": "0ec2c44164650b4c85697656fed5f3034aeabfdb3cc26f4c2154da13e488f2b1",
-  "sig": "m9V3OKIPYnqsxA4h1TNHry7Tk0T3Rp3gKekmTNtCgcsybjT2iCqzY5gQiMlh0rESv5Ak+JrC5x/4DMC9MM5oBA==",
-  "notes": "Folder create fix, mail.td and Primary fixes, login / 2FA / passkey fixes, bug fixes"
+  "version": "1.1.348",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.348/update_v1.1.348.zip",
+  "sha256": "eaa1355af67f30ea9d9272f1246f410069bab174110ae0757fd4db4cb0775109",
+  "sig": "htUm30myZLJVwKdLcrOikfoBjjwEZaGc83x1pEKzKt8x23D57rop9dslxMZltHU+SCOatcwXwqRcGyVJm1dsDA==",
+  "notes": "Hotmail recovery code fix, passkey / 2FA / login fixes, bug fixes"
 }
