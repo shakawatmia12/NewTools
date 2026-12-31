@@ -1,7 +1,7 @@
 {
-  "version": "1.1.349",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.349/update_v1.1.349.zip",
-  "sha256": "c177007920eabc42f94ac1f8faaf5c9e48ade6c8e631cf03a90802653206593a",
-  "sig": "NHWbnv1iVDZZJ+Ki3tHxaQAGbPw1kAutpO2RmEXt0SYtXI8pPEAuUIUHE4j2dWtfMpa9hFDr8d2YVFj+jPOYDA==",
-  "notes": "Move Page Admin fix (page in BM, no repeated switching), unassigned BM pages shown, Add friends by UID second try, bug fixes"
+  "version": "1.1.350",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.350/update_v1.1.350.zip",
+  "sha256": "c929df6055e89d3053c845dce79679069b4aa3e6e62d29650c7bbbac36ae4c80",
+  "sig": "WCH1niuV/1px07pbyDGobIaRwgpAQGU4LQmxNArY2Ak94A+r6KZVaZiWMRt1RTgUCJ7D7INoXjsoN2O8ut4GAw==",
+  "notes": "Hotmail login and recovery code fixes, Open Browser opens an empty tab, new Open Custom Link, login / passkey fixes, bug fixes"
 }
