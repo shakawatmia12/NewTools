@@ -1,7 +1,7 @@
 {
-  "version": "1.1.350",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.350/update_v1.1.350.zip",
-  "sha256": "c929df6055e89d3053c845dce79679069b4aa3e6e62d29650c7bbbac36ae4c80",
-  "sig": "WCH1niuV/1px07pbyDGobIaRwgpAQGU4LQmxNArY2Ak94A+r6KZVaZiWMRt1RTgUCJ7D7INoXjsoN2O8ut4GAw==",
-  "notes": "Hotmail login and recovery code fixes, Open Browser opens an empty tab, new Open Custom Link, login / passkey fixes, bug fixes"
+  "version": "1.1.351",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.351/update_v1.1.351.zip",
+  "sha256": "8f70251944d7d4e2085b5221e6b7df8da0117a56a724a65355242ede5efe7081",
+  "sig": "XrvAVG3x/4kWqVmAHjZ61+7UA0apLzcBv6UBzuhG3cU1qn6Fw2gXKz2lOF1nYrSqDH0ACoulrokbPIK+cpNSBg==",
+  "notes": "Email check and Primary Method check have separate ticks, more than 20 BMs show their role, Add friend / login / passkey fixes, bug fixes"
 }
