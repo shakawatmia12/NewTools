@@ -1,7 +1,7 @@
 {
-  "version": "1.1.351",
-  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.351/update_v1.1.351.zip",
-  "sha256": "8f70251944d7d4e2085b5221e6b7df8da0117a56a724a65355242ede5efe7081",
-  "sig": "XrvAVG3x/4kWqVmAHjZ61+7UA0apLzcBv6UBzuhG3cU1qn6Fw2gXKz2lOF1nYrSqDH0ACoulrokbPIK+cpNSBg==",
-  "notes": "Email check and Primary Method check have separate ticks, more than 20 BMs show their role, Add friend / login / passkey fixes, bug fixes"
+  "version": "1.1.352",
+  "url": "https://github.com/shakawatmia12/NewTools/releases/download/v1.1.352/update_v1.1.352.zip",
+  "sha256": "7a59f6b85e6b46eebd2e3f39de6af362e008bf2bf6adbb7fd96191dd801f172a",
+  "sig": "wBNM/Qqtuwgbw9NwiMcGjpRpJAwCPIUZoE4T8sif3aH2rVJHBlbtLIH8DssN/2fLfMYz5w04cAYRFRr6EGfcAg==",
+  "notes": "282: normal tasks (Check Primary, Script, 2FA, Passkey, Login) never press anything on a 282 page; only the 282 tools and Warm Up do. Mouse access: fairer turns between browsers, a window that lost its connection gets the mouse back. Login code: waits while Facebook is still checking. Login list (After Check): new layout is read."
 }
